@@ -1,0 +1,12 @@
+Semester 6 CSE Subject Overview
+
+Branch: Computer Science and Engineering
+Semester: 6
+
+Subjects:
+1. Artificial Intelligence (BCS-351)
+2. Business Managment (BHM-354)
+3. Parallel And Distributed Programming (BCS-353)
+4. Software Engineering (BCS-35)
+
+This file provides a direct semester-level reference for the subject list stored in the Semester 6 knowledge base.

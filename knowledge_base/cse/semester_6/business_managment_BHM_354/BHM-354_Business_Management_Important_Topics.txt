@@ -1,0 +1,266 @@
+================================================================
+SUBJECT: BUSINESS MANAGEMENT
+SUBJECT CODE: BHM-354
+BRANCH: B.Tech. (CS, IT/CA, ECE) | Year: III | Semester: VI
+Credits: 2
+================================================================
+
+================================================================
+UNIT - I: INTRODUCTION TO BUSINESS
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Business - Basics ⭐
+   - Meaning & Definition of Business
+   - Need for Business
+   - Nature of Business
+   - Scope of Business
+   - Objectives of Business
+
+2. Qualities of a Successful Businessman ⭐ (Frequently Asked)
+   - Vision, Risk-taking ability, Leadership, Communication,
+     Decision-making, Integrity, Adaptability
+   - Relation to engineering/start-up environment
+
+3. Forms of Business Ownership ⭐ (Frequently Asked)
+   - Private Sector: Sole Proprietorship, Partnership, Company
+   - Public Sector Undertakings (PSU)
+   - Joint Sector Undertakings
+   - Differences & Features of each
+
+4. Public-Private Partnership (PPP) ⭐
+   - Meaning & Concept
+   - Models of PPP (BOT, BOOT, etc.)
+   - Advantages & Applications
+
+5. NGO
+   - Meaning Only (as per syllabus)
+
+================================================================
+UNIT - II: MANAGEMENT THOUGHT & PRINCIPLES
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Management - Introduction
+   - Meaning & Definition
+   - Characteristics of Management
+   - Emergence of Management Thought
+
+2. Scientific Management ⭐ (Frequently Asked)
+   - F.W. Taylor's principles
+   - Key contributions: Time study, Motion study, Piece-rate system
+   - Difference between Scientific Management & Bureaucracy
+
+3. Bureaucracy ⭐
+   - Max Weber's concept
+   - Features: Hierarchy, Rules, Impersonality, Division of Labour
+   - Scientific Management vs Bureaucracy (Comparison Table)
+
+4. Administrative Theories of Management
+   - Henri Fayol's 14 Principles of Management ⭐
+     → Division of Work, Authority & Responsibility, Discipline,
+       Unity of Command, Unity of Direction, Scalar Chain,
+       Equity, Initiative, Esprit de Corps, etc.
+
+5. Social Responsibility of Management ⭐ (Frequently Asked)
+   - Responsibility towards: Shareholders, Employees,
+     Customers, Society, Government
+
+6. Business Ethics ⭐ (Frequently Asked)
+   - Meaning & Importance
+   - Principles of Business Ethics
+   - Why ethics matters in business management
+
+================================================================
+UNIT - III: PLANNING, DECISION MAKING & COMMUNICATION
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Planning ⭐ (Compulsory in Minor Test)
+   - Meaning & Definition
+   - Characteristics of a Good Plan:
+     → Goal-oriented, Flexible, Precise, Time-bound,
+       Comprehensive, Practical
+   - Planning Process (Steps)
+   - Types of Plans: Strategic, Tactical, Operational,
+     Standing, Single-use plans
+
+2. MBO & MBE ⭐ (Frequently Asked)
+   - MBO (Management By Objectives):
+     → Concept by Peter Drucker
+     → Process: Goal Setting → Action Planning → Review
+     → Key Elements: Participation, Specific Goals, Feedback
+   - MBE (Management By Exception):
+     → Focus only on significant deviations
+     → Saves managerial time
+   - Key Differences between MBO and MBE
+
+3. Decision Making ⭐
+   - Meaning & Definition
+   - Types of Decisions:
+     → Programmed vs Non-Programmed
+     → Strategic vs Operational
+     → Individual vs Group
+   - Steps in Decision Making:
+     1. Identify the Problem
+     2. Gather Information
+     3. Identify Alternatives
+     4. Evaluate Alternatives
+     5. Select Best Alternative
+     6. Implement Decision
+     7. Evaluate & Review
+
+4. Communication ⭐ (Frequently Asked)
+   - Meaning & Definition
+   - Importance of Communication in Business
+   - Types of Communication:
+     → Formal vs Informal
+     → Verbal vs Non-Verbal
+     → Upward, Downward, Horizontal (based on direction)
+   - Barriers to Communication
+   - Impact on business environment
+
+================================================================
+UNIT - IV: ORGANISATION, STAFFING & CONTROL
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Organisation ⭐ (Compulsory in Minor Test)
+   - Meaning & Definition
+   - Characteristics of Organisation
+   - Importance & Objectives of Organisation
+   - Steps in Organisation Process
+   - How organisational structure affects business management
+
+2. Organisation Structure ⭐
+   - Types: Line, Line & Staff, Functional, Committee
+   - Merits & Demerits of each type
+
+3. Departmentation
+   - Meaning
+   - Basis for Departmentation:
+     → By Function, Product, Territory, Customer, Process
+
+4. Span of Management
+   - Meaning Only (as per syllabus)
+   - Wide Span vs Narrow Span (basic idea)
+
+5. Centralization vs Decentralization ⭐ (Frequently Asked)
+   - Definitions
+   - Key Differences:
+     → Authority, Decision-making, Control, Flexibility
+   - Merits & Demerits of each
+   - When to use Centralization vs Decentralization
+
+6. Staffing ⭐ (Frequently Asked)
+   - Meaning & Definition
+   - Functions of Staffing:
+     → Manpower Planning, Recruitment, Selection,
+       Training, Performance Appraisal, Promotion
+   - Selection Procedure Steps:
+     1. Application Screening
+     2. Preliminary Interview
+     3. Written Test
+     4. Selection Interview
+     5. Medical Examination
+     6. Reference Check
+     7. Job Offer
+   - Instruments used in Selection:
+     → Application Forms, Tests (Aptitude, Intelligence,
+       Personality), Interviews, Assessment Centres
+
+================================================================
+TOPIC PRIORITY SUMMARY (Based on Exam Pattern Analysis)
+================================================================
+
+⭐⭐⭐ HIGH PRIORITY (Asked in both Minor & Major):
+  - Characteristics of a Good Plan & Planning Process
+  - MBO vs MBE (Concept, Process & Differences)
+  - Communication (Types & Importance)
+  - Importance of Organisation & Organisational Structure
+  - Staffing Function & Selection Procedure
+  - Centralization vs Decentralization
+  - Social Responsibility of Management
+  - Business Ethics (Meaning & Importance)
+  - Scientific Management vs Bureaucracy
+  - Forms of Business Ownership (Public, Private, Joint)
+
+⭐⭐ MEDIUM PRIORITY:
+  - Qualities of a Successful Businessman
+  - Public-Private Partnership (PPP)
+  - Fayol's 14 Principles of Management
+  - Decision Making (Steps & Types)
+  - Types of Organisational Structure
+  - Departmentation
+
+⭐ STANDARD COVERAGE:
+  - Nature & Scope of Business
+  - Emergence of Management Thought
+  - Types of Plans
+  - Span of Management (Meaning only)
+  - NGO (Meaning only)
+
+================================================================
+EXAM PATTERN NOTES
+================================================================
+
+Minor Test-1 (10 Marks, 1 Hr) [Based on Pattern Analysis]:
+  - Covers Unit I & Unit II (first half of syllabus)
+  - 2 Questions, attempt any 2 parts each (Q.a compulsory)
+  - Q1a (Compulsory - ~6 marks): Nature, Scope & Objectives of Business
+      OR Qualities of a Successful Businessman with examples
+  - Q1b (~4 marks): Forms of Business Ownership - Public, Private, Joint
+  - Q1c (~4 marks): Public-Private Partnership (PPP) model
+  - Q2a (Compulsory - ~6 marks): Principles of Management (Fayol's 14 Principles)
+      OR Characteristics of Management with emergence of management thought
+  - Q2b (~4 marks): Scientific Management vs Bureaucracy (Taylor vs Weber)
+  - Q2c (~4 marks): Social Responsibility of Management & Business Ethics
+  - Tip: Unit I & II theory questions — always support with examples
+
+Minor Test-2 (10 Marks, 1 Hr):
+  - 2 Questions, attempt any 2 parts each (Q.a compulsory)
+  - Q1a (Compulsory): Characteristics of Good Planning [6 marks]
+  - Q1b: MBO & MBE Process [4 marks]
+  - Q1c: Communication - Importance & Types [4 marks]
+  - Q2a (Compulsory): Importance of Organisation & Structure [6 marks]
+  - Q2b: Staffing Function [4 marks]
+  - Q2c: Span of Management + Centralisation vs Decentralisation [4 marks]
+
+Major Exam (50 Marks, 2 Hrs):
+  - Q1: Any 4 of 6 parts (5 marks each) = All Units
+  - Q2: Any 3 of 4 parts (5 marks each) = Unit I & II
+  - Q3: Any 3 of 4 parts (5 marks each) = Unit III & IV
+  - Tip: Always relate answers to engineering/business environment
+    as questions frequently ask "how does X affect engineering setting"
+
+================================================================
+QUICK REVISION COMPARISONS
+================================================================
+
+Scientific Management vs Bureaucracy:
+  - Scientific Management (Taylor): Focus on productivity,
+    time & motion study, piece-rate wages, shop floor level
+  - Bureaucracy (Weber): Focus on structure, rules,
+    hierarchy, impersonal relationships, organisation-wide
+
+MBO vs MBE:
+  - MBO: Proactive, all managers involved, goal-setting focus
+  - MBE: Reactive, top management focus, exception-based control
+
+Centralization vs Decentralization:
+  - Centralization: Authority at top, uniform policy,
+    slow decisions, suitable for small firms
+  - Decentralization: Authority distributed, faster decisions,
+    employee empowerment, suitable for large firms
+
+Formal vs Informal Communication:
+  - Formal: Official channels, documented, slower
+  - Informal: Grapevine, faster, not documented
+
+================================================================
+END OF DOCUMENT
+================================================================

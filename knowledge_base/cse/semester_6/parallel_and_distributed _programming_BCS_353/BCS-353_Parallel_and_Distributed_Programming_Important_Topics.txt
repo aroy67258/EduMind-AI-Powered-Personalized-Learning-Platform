@@ -1,0 +1,316 @@
+================================================================
+SUBJECT: PARALLEL AND DISTRIBUTED PROGRAMMING
+SUBJECT CODE: BCS-353
+BRANCH: B.Tech. (CSE) | Year: III | Semester: VI
+Credits: 4
+================================================================
+
+================================================================
+UNIT - I: PARALLEL COMPUTING & THEORETICAL FOUNDATIONS
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Parallel Computer Models
+   - Theoretical models (PRAM, BSP, etc.)
+   - Parallel Architectural Classification Schemes
+   - Multiprocessor System & Interconnection Networks
+
+2. Speedup & Efficiency (Numericals Expected)
+   - Formula: Speedup (S) = T_serial / T_parallel
+   - Formula: Efficiency (E) = S / Number of Processors
+   - Example: 100 sec on 1 processor, 30 sec on 4 processors
+     → S = 100/30 ≈ 3.33, E = 3.33/4 ≈ 0.83 (83%)
+
+3. Key Properties of Parallel Computing Algorithms
+   - Scalability, Portability, Locality, Modularity
+
+4. Theoretical Foundations for Distributed Systems
+   - Limitations of Distributed Systems
+   - Absence of Global Clock
+   - Shared Memory concepts
+
+5. Logical Clocks ⭐ (Frequently Asked)
+   - Lamport's Logical Clock
+   - Vector Logical Clocks
+   - Comparison between Lamport's and Vector Clocks
+   - Causal Ordering of Messages
+
+6. Global State & Termination Detection
+   - Chandy-Lamport Global Snapshot Algorithm
+   - Termination Detection algorithms
+
+================================================================
+UNIT - II: DISTRIBUTED MUTUAL EXCLUSION
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Distributed Mutual Exclusion - Overview ⭐
+   - Definition & Requirements
+   - Classification of DME Algorithms
+   - Performance Metrics (message complexity, synchronization delay, response time)
+
+2. Non-Token Based Algorithms ⭐
+   - Ricart-Agrawala Algorithm
+     → Message Complexity: 2(N-1) messages per CS entry
+   - Lamport's Algorithm
+
+3. Token Based Algorithms ⭐
+   - Suzuki-Kasami Algorithm
+     → Broadcast-based token passing
+   - Raymond's Tree-Based Algorithm
+
+4. Performance Comparison Table
+   - Algorithm | Messages per CS | Delay | Fault Tolerance
+
+================================================================
+UNIT - III: DISTRIBUTED DEADLOCK DETECTION & AGREEMENT PROTOCOLS
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Deadlock Basics ⭐
+   - System Model
+   - Four Necessary Conditions: Mutual Exclusion, Hold & Wait,
+     No Preemption, Circular Wait
+   - Resource Deadlock vs Communication Deadlock
+   - Deadlock Prevention, Avoidance, Detection & Resolution
+
+2. Wait-for Graph (WFG) ⭐ (Numericals Expected)
+   - Drawing WFG from process dependencies
+   - Detecting cycles = Deadlock exists
+   - Example: P1→P2→P3→P4→P5→P1 (Deadlock cycle!)
+
+3. Centralized Deadlock Detection ⭐
+   - Concept and Working
+   - Phantom Deadlock Problem & Resolution
+   - Coordinator-based approach
+
+4. Distributed Deadlock Detection Algorithms ⭐
+   - Path Pushing Algorithm
+     → Sends entire local WFG to neighbors
+     → Higher memory requirement, detects resource deadlock
+   - Edge Chasing Algorithm (Probe-based)
+     → Sends small probe messages along edges
+     → Used for communication deadlocks (Chandy-Misra-Haas)
+   - Comparison: Message complexity, Detection time, Memory,
+     Reliability
+
+5. Chandy-Misra-Haas Algorithm ⭐ (Frequently Asked)
+   - For resource model and communication model
+   - Probe message: (initiator, sender, receiver)
+
+6. Agreement Protocols ⭐
+   - Byzantine Agreement Problem
+     → Condition: n ≥ 3f + 1 (n = total nodes, f = faulty nodes)
+     → Proof by contradiction for n = 3f (agreement fails)
+   - Consensus Problem
+   - Interactive Consistency Problem
+   - Solutions to Byzantine Agreement
+   - Applications of Agreement Protocols
+
+================================================================
+UNIT - IV: DISTRIBUTED FILE SYSTEMS, ALGORITHMS & CORBA
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Distributed File Systems (DFS) ⭐
+   - File Service Architecture
+   - Design Principles of DFS
+
+2. Network File System (NFS) ⭐ (Frequently Asked)
+   - Protocol Structure (UDP/TCP based, RPC)
+   - Mounting Mechanism (Virtual File System layer)
+   - Caching Strategies (client-side & server-side)
+   - Transparency & Consistency in NFS
+   - Stateless Server Design
+
+3. Andrew File System (AFS)
+   - Design Philosophy (callback-based consistency)
+   - Comparison with NFS:
+     → NFS: stateless, kernel-integrated, simple
+     → AFS: stateful, scalable, better for WAN
+
+4. Distributed Algorithms
+   - Communication Protocols
+   - Balanced Sliding Window Protocol ⭐
+     → Window-based flow control
+     → Role of Acknowledgments (ACKs)
+   - Routing Algorithms
+     → Destination-Based Routing vs Source-Based Routing
+   - Deadlock-Free Packet Switching
+   - Wave & Traversal Algorithms
+
+5. Election Algorithms ⭐
+   - Bully Algorithm
+     → Highest ID node becomes leader
+     → Election, Coordinator, OK messages
+   - Ring Algorithm
+     → Token-based election in logical ring
+
+6. CORBA Case Study ⭐
+   - CORBA Architecture (ORB, IDL, Stubs, Skeletons)
+   - CORBA RMI - how it enables distributed communication
+   - CORBA Services
+   - CORBA RMI vs Java RMI:
+     → CORBA: language-independent, uses IDL
+     → Java RMI: Java-only, tighter integration
+
+================================================================
+TOPIC PRIORITY SUMMARY (Based on Exam Pattern Analysis)
+================================================================
+
+⭐⭐⭐ HIGH PRIORITY (Asked in both Minor & Major):
+  - Lamport's & Vector Logical Clocks
+  - Ricart-Agrawala & Suzuki-Kasami Algorithms
+  - Centralized Deadlock Detection + Phantom Deadlock
+  - Edge Chasing vs Path Pushing Algorithms
+  - Byzantine Agreement Problem (n ≥ 3f+1 proof)
+  - NFS Architecture, Mounting & Caching
+  - CORBA RMI vs Java RMI
+  - Bully / Ring Election Algorithm
+  - Balanced Sliding Window Protocol
+  - Wait-for Graph (Numerical)
+
+⭐⭐ MEDIUM PRIORITY:
+  - Speedup & Efficiency Numericals
+  - Chandy-Misra-Haas Algorithm
+  - Distributed System Limitations
+  - Global State / Chandy-Lamport Snapshot
+  - AFS vs NFS Comparison
+  - Routing Algorithms
+
+⭐ STANDARD COVERAGE:
+  - Parallel Architecture Classification
+  - Deadlock Prevention & Avoidance
+  - Consensus & Interactive Consistency
+  - Wave & Traversal Algorithms
+  - CORBA Services
+
+================================================================
+EXAM PATTERN NOTES
+================================================================
+
+Minor Test-1 (10 Marks, 1 Hr) [Based on Pattern Analysis]:
+  - Covers Unit I & Unit II (first half of syllabus)
+  - 2 Questions, attempt any 2 parts each (Q.a compulsory)
+  - Q1a (Compulsory - ~3 marks): Parallel Computer Models &
+      Architectural Classification Schemes
+      OR Speedup & Efficiency Numerical
+      (S = T_serial/T_parallel, E = S/P)
+  - Q1b (~2 marks): Lamport's Logical Clock OR Vector Clock
+      → Comparison between both + Causal Ordering of Messages
+  - Q1c (~2 marks): Limitations of Distributed Systems +
+      Absence of Global Clock / Shared Memory concepts
+  - Q2a (Compulsory - ~3 marks): Distributed Mutual Exclusion
+      → Definition, Requirements & Classification
+      → Ricart-Agrawala Algorithm with message complexity
+  - Q2b (~2 marks): Token-Based Algorithms
+      → Suzuki-Kasami Algorithm
+  - Q2c (~2 marks): Performance Metrics for DME Algorithms
+      → Message complexity, Synchronization delay, Response time
+  - Tip: Unit I often has numericals (Speedup/Efficiency);
+    Unit II theory — always mention message complexity of algorithms
+
+Minor Test-2 (10 Marks, 1 Hr) [Covers Unit III & IV]:
+  - 2 Questions, attempt any 2 parts each (Q.a compulsory)
+  - Q1a (Compulsory - ~3 marks): Centralized Deadlock Detection
+      → How coordinator collects WFG from all sites
+      → Phantom Deadlock Problem: false deadlock due to
+        message delays — Resolution: re-verify before declaring
+      → Draw the centralized deadlock detection diagram
+  - Q1b (~2 marks): Path Pushing vs Edge Chasing Algorithms
+      → Path Pushing: sends entire local WFG to neighbours,
+        higher memory, detects resource deadlocks
+      → Edge Chasing: sends small probe messages along edges,
+        low memory, detects communication deadlocks (CHM algo)
+      → Compare: message complexity, detection time,
+        memory requirements, reliability
+  - Q1c (~2 marks): Byzantine Agreement Problem
+      → Condition: n ≥ 3f+1 (n = nodes, f = faulty nodes)
+      → Show why n = 3f fails with contradiction/example
+      → Consensus vs Byzantine Agreement vs Interactive
+        Consistency — brief difference
+  - Q2a (Compulsory - ~3 marks): Distributed File Systems (DFS)
+      → NFS Architecture: VFS layer, RPC-based, stateless server
+      → Protocol Structure: UDP/TCP, NFS protocol stack
+      → Mounting Mechanism: mount protocol, remote mount
+      → Caching: client-side (attribute + data), server-side
+      → How NFS ensures transparency & consistency
+  - Q2b (~2 marks): Balanced Sliding Window Protocol
+      → Window-based flow control mechanism
+      → Role of ACKs: cumulative acknowledgment,
+        retransmission on timeout, window sliding on ACK
+      → Sender window size & receiver buffer management
+  - Q2c (~2 marks): CORBA RMI vs Java RMI
+      → CORBA: language-independent, uses IDL (Interface
+        Definition Language), platform-neutral ORB
+      → Java RMI: Java-only, uses Java interfaces,
+        tighter JVM integration, simpler setup
+      → CORBA Services overview
+  - Tip: Always draw diagrams for NFS architecture and
+    Deadlock detection; WFG cycle detection is likely as
+    a short numerical — practise drawing wait-for graphs
+
+Major Exam (50 Marks, 3 Hrs):
+  - Q1: Any 5 of 6 short parts (2 marks each) = All Units
+      → Likely topics: Parallel models, Mutual exclusion
+        challenges, Deadlock conditions, Chandy-Misra-Haas,
+        WFG cycle detection, Routing algorithms
+      → Each answer: 4-6 lines + diagram if applicable
+      → Tip: Attempt all 6 and strike out weakest one
+
+  - Q2: Any 2 of 3 parts (5 marks each) = Unit I
+      → Part (i): Speedup & Efficiency Numerical [3 marks]
+         Formula: S = T_serial / T_parallel
+         Formula: E = S / P × 100%
+         Always show formula → substitution → final answer
+      → Part (ii): Properties of Parallel Algorithms [2 marks]
+         Scalability, Portability, Locality, Modularity
+      → Other likely questions: Lamport's & Vector Clocks
+         with event ordering example, Global State /
+         Chandy-Lamport Snapshot Algorithm
+
+  - Q3: Any 2 of 3 parts (5 marks each) = Unit II
+      → Part (i): Ricart-Agrawala + Suzuki-Kasami [3 marks]
+         Ricart-Agrawala: REQUEST → REPLY → CS → RELEASE
+         Message complexity: 2(N-1) per CS entry
+         Suzuki-Kasami: broadcast-based token passing
+      → Part (ii): Token vs Non-Token algorithms [2 marks]
+         Performance analysis with diagrams
+      → Other likely: Classification of DME + requirements,
+         Performance metrics comparison table
+
+  - Q4: Any 2 of 3 parts (5 marks each) = Unit III
+      → Part (i): Edge Chasing + Path Pushing [3 marks]
+         Draw WFG, explain probe/path message flow,
+         show how cycle detection works in distributed env
+      → Part (ii): Consensus algorithm simulation [2 marks]
+         Show effect of 1 faulty node on agreement
+      → Other likely: Byzantine Agreement proof (n≥3f+1),
+         Deadlock prevention vs avoidance vs detection
+
+  - Q5: Any 2 of 3 parts (5 marks each) = Unit IV
+      → Part (i): CORBA Architecture + RMI [3 marks]
+         Draw: Client → Stub → ORB → Skeleton → Server
+         Explain IDL, Object Adapter, CORBA Services
+      → Part (ii): NFS vs AFS Comparison [2 marks]
+         NFS: stateless, kernel-integrated, RPC-based
+         AFS: stateful, callback consistency, scalable WAN
+      → Other likely: Election Algorithm (Bully/Ring) with
+         step-by-step leader selection, Routing algorithms
+         (Destination-based vs Source-based)
+
+  - General Major Exam Tips:
+      → Always draw diagrams: WFG, NFS stack, CORBA arch,
+        Ring/Bully election steps
+      → For numericals: write formula first, then substitute
+      → For algorithms: write steps + message complexity
+      → Attempt Q1 last after completing longer questions
+      → Each 5-mark answer: ~1 page with diagram
+
+================================================================
+END OF DOCUMENT
+================================================================

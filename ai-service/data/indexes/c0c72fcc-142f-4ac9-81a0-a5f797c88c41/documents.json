@@ -1,0 +1,65 @@
+[
+  {
+    "id": "9dd35a51-2937-4c91-a706-2ad11d036b13",
+    "text": "ARTIFICIAL INTELLIGENCE B. Tech. (CSE) - Year III, Semester VI Major Examination: 2024-2025 Previous Year Questions (PYQs) Time: 3 Hours Total Marks: 50 Note: Attempt ALL questions. Q1: 2 marks each | Q2-Q5: 5 marks each (Attempt any 2 parts) Q1. Attempt any Five parts of the following: (All Units) [2 marks each = 10 marks total] a) Analyze and explain how informed and uninformed search algorithms differ, citing examples. b) Compare and evaluate overfitting and underfitting in terms of model performance and generalization. c) Explain the structure of a Hidden Markov Model (HMM) with the help of an example scenario. d) Analyze the impact of Curse of Dimensionality on AI models and suggest ways to mitigate it. e) What is a Constraint Satisfaction Problem (CSP)? Name any two real-life examples. f) Analyze the difference between lemmatization and stemming by applying them to a given text. g) Find out the number of possible hidden state sequences of length \u25a0 with n number of hidden states.",
+    "metadata": {
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "54974de5-0e49-4ac2-b765-57e4cbd358a1",
+    "text": "s. f) Analyze the difference between lemmatization and stemming by applying them to a given text. g) Find out the number of possible hidden state sequences of length \u25a0 with n number of hidden states. Q2. Attempt any Two parts of the following: (Unit-I) [5 marks each] a) (i) Consider the following graph with nodes A (Start), B, C, D, E, F (Finish), and G, and edge weights: \u007f A \u2192 B: 4, A \u2192 C: 3 \u007f B \u2192 C: 6, B \u2192 D: 5 \u007f C \u2192 D: 11, C \u2192 E: 5, C \u2192 G: 2 \u007f D \u2192 E: 5, D \u2192 F: 2, D \u2192 G: 10 \u007f E \u2192 G: 5, G \u2192 F: 3 Heuristic values to F: h(A) = 8, h(B)=7, h(C)=5, h(D)=3, h(E)=4, h(F)=0, h(G)=3. Using A* search, find the shortest path from A to F and its cost. List the nodes expanded in order and their f-scores. [3 marks] (ii) List and briefly explain any four key properties of search algorithms. [2 marks] b) (i) Explain different types of Intelligent agents. [3 marks] (ii) Using Na\u00efve Bayes classification, classify whether the new customer will buy the smartphone. [3 marks] (iii) Explain the role of memb",
+    "metadata": {
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "0770813f-ab5d-48dc-ae97-58472b468baf",
+    "text": "(i) Explain different types of Intelligent agents. [3 marks] (ii) Using Na\u00efve Bayes classification, classify whether the new customer will buy the smartphone. [3 marks] (iii) Explain the role of membership function in fuzzy logic with example. [2 marks] Q2 (continued) c) You are given the following dataset about whether a person will buy a computer based on Age, Student status, and Credit Rating: ID Age Student Credit Rating Buys Computer 1 Youth No Fair No 2 Youth No Excellent No 3 Middle No Fair Yes 4 Senior Yes Fair Yes 5 Senior No Fair Yes 6 Senior No Fair Yes 7 Senior No Excellent No 8 Middle No Excellent Yes 9 Youth Yes Fair Yes 10 Youth Yes Excellent Yes 11 Senior Yes Excellent Yes Using the ID3 Decision Tree Algorithm, perform the following: i. Compute the entropy of the full dataset for the target attribute Buys Computer. [1 mark] ii. Compute the information gain for each of the attributes: Age, Student, Credit Rating [2 marks] iii. Identify the best attribute to split the da",
+    "metadata": {
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "dad8e26e-90a9-4f88-9e35-a253038eb00c",
+    "text": "set for the target attribute Buys Computer. [1 mark] ii. Compute the information gain for each of the attributes: Age, Student, Credit Rating [2 marks] iii. Identify the best attribute to split the dataset at the root node based on the maximum information gain. [1 mark] (b) Differentiate between Classification and Regression. [1 mark] Q2 (continued) - Expectation-Maximization & BBN (ii) What is a Bayesian Belief Network (BBN)? Explain its components and how it represents probabilistic relationships. [2 marks] b) (a) What is Expectation-Maximization algorithm? How does it work and what is its usefulness? [2 marks] (b) Briefly describe each step in the life cycle of Natural Language Processing. [3 marks] c) Given the following Hidden Markov Model (HMM): \u007f Hidden states: Rainy, Sunny \u007f Observations: Walk, Shop, Clean \u007f Initial Probabilities (\u03c0): P(Rainy) = 0.6, P(Sunny) = 0.4 Transition Probabilities (A): From/To Rainy Sunny Rainy 0.7 0.3 Sunny 0.4 0.6 Emission Probabilities (B): State Wa",
+    "metadata": {
+      "chunk_number": 4
+    }
+  },
+  {
+    "id": "30229e27-e315-4bd6-9465-04619cabb336",
+    "text": "ations: Walk, Shop, Clean \u007f Initial Probabilities (\u03c0): P(Rainy) = 0.6, P(Sunny) = 0.4 Transition Probabilities (A): From/To Rainy Sunny Rainy 0.7 0.3 Sunny 0.4 0.6 Emission Probabilities (B): State Walk Shop Clean Rainy 0.1 0.4 0.5 Sunny 0.6 0.3 0.1 Observation sequence: Walk, Shop, Clean Use the Viterbi Algorithm to determine the most probable sequence of hidden states for the given observation sequence. Show all necessary steps. [5 marks] Q3. Attempt any Two parts of the following: (Unit-II) [5 marks each] a) Convert the following sentences into First order logic: i. If a person is honest and hardworking, then they are likely to succeed in life. ii. There exists a doctor who treats only patients with rare diseases. iii. No politician can be both completely honest and extremely successful at the same time. iv. There exists a book that explains quantum physics. v. If it rains, then the ground becomes wet. b) (a) What do you understand by the knowledge representation in AI? Analyze and",
+    "metadata": {
+      "chunk_number": 5
+    }
+  },
+  {
+    "id": "9170a3cc-ea43-4a6a-adb7-3fcb7de74e55",
+    "text": "at the same time. iv. There exists a book that explains quantum physics. v. If it rains, then the ground becomes wet. b) (a) What do you understand by the knowledge representation in AI? Analyze and compare various knowledge representation techniques used in AI. [5 marks] b) (c) Analyze any three approaches used for representing knowledge under uncertainty. [5 marks] Q3 (continued) - Search Algorithms & Reinforcement Learning c) (i) Define adversarial search and also explain the basic principle of Mini-max algorithm. [2 marks] (ii) Differentiate between Best-First Search and A* Search algorithm. [3 marks] (iii) Differentiate between classical search and adversarial search algorithms with examples. [2 marks] Q4. Attempt any Two parts of the following: (Unit-III) [5 marks each] a) You are given the function: f(x) = \u2212x\u00b2 + 10x Your goal is to maximize f(x) in the range: 0\u2264 x \u22647 Using the Genetic Algorithm approach, perform the following: i. Represent x using a 3-bit binary string. Write a",
+    "metadata": {
+      "chunk_number": 6
+    }
+  },
+  {
+    "id": "1afd7f14-aa68-4446-a0fe-4dc13225a106",
+    "text": "iven the function: f(x) = \u2212x\u00b2 + 10x Your goal is to maximize f(x) in the range: 0\u2264 x \u22647 Using the Genetic Algorithm approach, perform the following: i. Represent x using a 3-bit binary string. Write all possible values of x and corresponding f(x). [1 mark] ii. Consider the following initial population of 4 individuals (in binary): 010, 101, 111, 001. Convert them to decimal and compute their fitness values. [1 mark] iii. Apply roulette wheel selection to choose two parents. Show the selection probability for each individual. [2 marks] iv. Perform single-point crossover between the selected parents at position 2 to generate offspring. [1 mark] b) (i) List and briefly describe three categories of reinforcement learning techniques. [3 marks] (ii) Explain Q-learning with examples. [2 marks] Q5. Attempt any Two parts of the following: (Unit-IV) [5 marks each] a) (i) You are given the following training dataset for predicting whether a customer will buy a new smartphone based on their Age, I",
+    "metadata": {
+      "chunk_number": 7
+    }
+  },
+  {
+    "id": "15fefe8a-8706-4e96-9d48-be1d7a50ed7d",
+    "text": ". Attempt any Two parts of the following: (Unit-IV) [5 marks each] a) (i) You are given the following training dataset for predicting whether a customer will buy a new smartphone based on their Age, Income, and Gender: ID Age Income Gender Buys Smartphone 1 Youth High Male No 2 Youth High Female No 3 Middle High Male Yes 4 Senior Medium Female Yes 5 Senior Low Male Yes 6 Senior Low Female No 7 Middle Low Male Yes 8 Youth Medium Female No 9 Youth Low Male Yes 10 Senior Medium Male Yes A new customer is interested in buying a smartphone and has the following attributes: Age = Youth, Income = Low and Gender = Female Perform the following: i. Build a Decision Tree for the above dataset. [2 marks] ii. Using k-NN (with k=3), predict whether the new customer will buy a smartphone. [2 marks] iii. Calculate the Euclidean distance between the new customer and each training instance. [1 mark] Q5 (continued) b) (ii) What is a Bayesian Belief Network (BBN)? Explain its components and how it represe",
+    "metadata": {
+      "chunk_number": 8
+    }
+  },
+  {
+    "id": "f80b8ae1-7741-4286-b573-931b520e1faf",
+    "text": "Calculate the Euclidean distance between the new customer and each training instance. [1 mark] Q5 (continued) b) (ii) What is a Bayesian Belief Network (BBN)? Explain its components and how it represents probabilistic relationships. [2 marks] c) (i) Define adversarial search and also explain the basic principle of Mini-max algorithm. [2 marks] (ii) Differentiate between Best-First Search and A* Search algorithm. [3 marks] (iii) Differentiate between classical search and adversarial search algorithms with examples. [2 marks]",
+    "metadata": {
+      "chunk_number": 9
+    }
+  }
+]

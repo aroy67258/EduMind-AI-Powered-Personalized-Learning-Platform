@@ -1,0 +1,16 @@
+[
+  {
+    "id": "b79d13e2-84ab-43b1-8266-e403083cfd2d",
+    "text": "BCS-351 Roll No. B. Tech. (CSE) Year: Ill. Semester: VI Minor-1Test:2024-2025 Subject Name: Artificial Intelligence Time: I Hr. Note: Aempt ALL questions. Q1 Attempt any Two parts of the following. Q.1(a) is compulsory. Marks C B 0 (i) Find optimal path from Source s to Destination d using A* algorithm.Hcuristic values have becn provided in table as shown below.[3marks] a) h(s) l() h(b) hte) h(d) 3 0 (i) Compare A*and Best First Search algorithm in terms of optimality,completeness.time and space conplexity.[2marks] What are the Intclligent agents?How many different types of intelligent b) agents are? Find best path from Source S to Destination G using Uniform cost search algorithm. 12 Q2 Attempt any Two parts of the following. Q. 2(a) is compulsory. Convert the following English sentences inio First-Order Logie (FOL): Every student in the class passed the exam. a) Thcre exists a number that is greater than 10. No dogs can Ily. iv. Noone can be al the two places at the same time. What d",
+    "metadata": {
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "1e738290-0bc5-4caf-9414-186a561190d8",
+    "text": "inio First-Order Logie (FOL): Every student in the class passed the exam. a) Thcre exists a number that is greater than 10. No dogs can Ily. iv. Noone can be al the two places at the same time. What do you understund by knowledge representation in Al? What are the h) different methods to represent knowledge in Al? Differentiate between Forward chaining and Backward chaining with suitable example. Page",
+    "metadata": {
+      "chunk_number": 2
+    }
+  }
+]

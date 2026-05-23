@@ -1,0 +1,399 @@
+================================================================
+SUBJECT: SOFTWARE ENGINEERING
+SUBJECT CODE: BCS-352
+BRANCH: B.Tech. (CSE) | Year: III | Semester: VI
+Credits: 4
+================================================================
+
+================================================================
+UNIT - I: SOFTWARE PROCESS & REQUIREMENTS
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Software Engineering - Basics ⭐
+   - Definition & Significance
+   - Software Engineering Paradigm
+   - Software Process Overview
+
+2. Software Life Cycle Models ⭐ (Frequently Asked)
+   - Waterfall Model (Pure Waterfall) ⭐⭐ (Compulsory in Minor-1)
+     → Phases: Requirements → Design → Implementation
+       → Testing → Deployment → Maintenance
+     → Diagram is MUST to draw
+     → Limitations: No feedback, rigid, late testing
+   - Incremental Model
+     → Partial builds delivered in increments
+   - Spiral Model
+     → Risk-driven, iterative, 4 quadrants
+     → Best for risk handling
+   - Evolutionary Model
+   - Prototyping Model
+     → Steps: Identify requirements → Build prototype →
+       User evaluates → Refine → Final system
+   - Comparison: Waterfall vs Incremental vs Spiral
+     (Risk handling & User involvement)
+
+3. Software Requirements ⭐ (Frequently Asked)
+   - Functional Requirements:
+     → What the system should DO
+     → Example: User login, data retrieval
+   - Non-Functional Requirements:
+     → How the system should PERFORM
+     → Example: Performance, Security, Scalability,
+       Reliability, Portability
+
+4. Software Requirements Specification (SRS) ⭐
+   - Definition & Purpose
+   - Components of SRS document:
+     → Introduction, Overall Description, Specific Requirements,
+       External Interface Requirements, System Features,
+       Non-functional Requirements, Appendix
+
+5. Requirement Engineering Process ⭐ (Frequently Asked)
+   - Steps:
+     1. Feasibility Study
+     2. Requirements Elicitation & Analysis
+     3. Requirements Specification
+     4. Requirements Validation
+     5. Requirements Management
+   - Requirements Elicitation & Analysis:
+     → Techniques: Interviews, Surveys, Observation,
+       Prototyping, Use Cases
+
+6. Feasibility Studies ⭐
+   - Types:
+     → Technical Feasibility
+     → Economic Feasibility
+     → Operational Feasibility
+     → Schedule Feasibility
+     → Legal Feasibility
+
+7. Software Prototyping ⭐
+   - Prototyping in Software Process
+   - Types: Throwaway, Evolutionary, Incremental
+   - Advantages & Disadvantages
+
+8. Data & Behavioral Models
+   - Functional Modeling
+   - Behavioral Modeling
+   - Structured Analysis
+   - Data Dictionary: Purpose & Components
+
+================================================================
+UNIT - II: SOFTWARE DESIGN & METRICS
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Software Design - Basics ⭐
+   - Basic Concepts of Software Design
+   - Design Process Overview
+
+2. Architectural Design ⭐ (Frequently Asked)
+   - Definition & Importance
+   - Architectural Design vs Low-Level (Detailed) Design:
+     → Architectural: High-level structure, components,
+       relationships between modules
+     → Low-Level: Detailed logic, algorithms, data structures
+
+3. Low Level Design ⭐
+   - Modularization ⭐ (Frequently Asked)
+     → Breaking system into independent modules
+     → Benefits: Easier maintenance, reuse, testing
+   - Design Structure Charts
+   - Pseudo Codes
+   - Flow Charts
+
+4. Coupling and Cohesion ⭐⭐ (Compulsory in Minor-2)
+   - Cohesion: Degree to which elements of a module
+     belong together (HIGH cohesion = GOOD)
+     → Types: Functional, Sequential, Communicational,
+       Procedural, Temporal, Logical, Coincidental
+   - Coupling: Degree of dependency between modules
+     (LOW coupling = GOOD)
+     → Types: Data, Stamp, Control, External,
+       Common, Content coupling
+   - "Low Coupling – High Cohesion = Good Software"
+   - Functional Independence concept
+
+5. Design Strategies ⭐
+   - Function Oriented Design
+   - Object Oriented Design
+   - Top-Down Design:
+     → Start from main module, decompose downward
+   - Bottom-Up Design:
+     → Start from low-level modules, build upward
+   - Top-Down vs Bottom-Up (Comparison with examples)
+
+6. Software Metrics & Measurements ⭐ (Frequently Asked)
+   - Definition & Types of Metrics
+   - Size-Oriented Measures
+
+7. Halstead's Software Science ⭐ (Frequently Asked)
+   - Measures: n1 (distinct operators), n2 (distinct operands),
+     N1 (total operators), N2 (total operands)
+   - Program Vocabulary: n = n1 + n2
+   - Program Length: N = N1 + N2
+   - Volume, Difficulty, Effort formulas
+   - Significance in measuring code complexity
+
+8. Function Point (FP) Based Measures ⭐ (Frequently Asked)
+   - FP = Count Total × [0.65 + 0.01 × ΣFi]
+   - Components: External Inputs, External Outputs,
+     External Inquiries, Internal Logical Files,
+     External Interface Files
+   - Use in software size estimation & project management
+
+9. Cyclomatic Complexity ⭐⭐ (Compulsory in Minor-2)
+   - Definition: Measure of logical complexity of a program
+   - Methods to Calculate:
+     → Method 1: V(G) = E - N + 2P
+       (E = edges, N = nodes, P = connected components)
+     → Method 2: V(G) = Number of predicate nodes + 1
+     → Method 3: V(G) = Number of regions in CFG
+   - Control Flow Graph (CFG) construction
+   - Example with diagram is MUST
+
+10. Decision Tables ⭐ (Asked in Minor-2)
+    - Components: Conditions, Actions, Rules
+    - Creating decision tables for scenarios
+    - Example: Bookstore discount scenario
+
+================================================================
+UNIT - III: SOFTWARE TESTING
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Software Testing - Overview ⭐
+   - Taxonomy of Software Testing Levels
+   - Defect, Fault & Failure ⭐
+     → Defect: Flaw in design/code
+     → Fault: Activated defect causing incorrect state
+     → Failure: System deviates from expected behavior
+     → Relationship & Examples
+
+2. Black Box Testing ⭐⭐ (Compulsory in Minor-2)
+   - Tests functionality without knowing internal code
+   - Techniques:
+     → Equivalence Partitioning
+     → Boundary Value Analysis (BVA) / BVC
+     → Decision Table Testing
+     → State Transition Testing
+
+3. Boundary Value Analysis ⭐⭐ (Frequently Asked - Numericals)
+   - Testing at boundaries of input domains
+   - BVC (Boundary Value Coverage)
+   - Robust Testing (includes invalid boundary values)
+   - Worst-Case Testing (all combinations of boundary values)
+   - Example: Prime number program [1,100] range
+
+4. White Box / Structural Testing ⭐ (Frequently Asked)
+   - Tests internal structure/code
+   - Techniques: Statement Coverage, Branch Coverage,
+     Path Coverage, Condition Coverage
+   - Black Box vs White Box Testing (Comparison)
+   - Using both simultaneously
+
+5. Testing Levels ⭐ (Frequently Asked)
+   - Unit Testing: Individual modules tested in isolation
+   - Integration Testing: Modules combined & tested together
+     → Top-Down, Bottom-Up, Sandwich approaches
+   - Validation Testing: Validates against SRS requirements
+   - System Testing: Entire system tested end-to-end
+
+6. Regression Testing ⭐
+   - Re-testing after modifications/enhancements
+   - Importance during maintenance
+
+7. Software Testing Strategies
+   - V-Model of Testing
+   - Test Plan, Test Case, Test Suite
+
+8. Debugging ⭐
+   - Definition: Finding and fixing defects
+   - Common Debugging Techniques:
+     → Brute Force, Backtracking, Cause Elimination,
+       Program Slicing, Rubber Duck Debugging
+
+================================================================
+UNIT - IV: COST ESTIMATION, PROJECT MANAGEMENT & SCM
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Software Cost Estimation ⭐
+   - Zipf's Law
+   - Overview of Estimation Techniques
+
+2. COCOMO Model ⭐⭐ (Compulsory in Minor-1 - Numerical)
+   - Constructive Cost Model by Barry Boehm
+   - Three Modes:
+     → Organic: Small, simple projects; E = 2.4(KLOC)^1.05
+     → Semi-detached: Medium complexity; E = 3.0(KLOC)^1.12
+     → Embedded: Complex, real-time; E = 2.2(KLOC)^1.20 ⭐
+   - Basic COCOMO Formula: E = a(KLOC)^b
+   - Development Time: T = c(E)^d
+   - Numerical Example:
+     → 20,000 LOC (20 KLOC), Embedded mode
+     → E = 2.2 × (20)^1.5 = 2.2 × 89.44 ≈ 196.77 person-months
+   - Intermediate & Detailed COCOMO (overview)
+
+3. Function Point Models ⭐
+   - FP-based cost estimation
+   - Relation to project size & effort
+
+4. Delphi Method
+   - Expert-based estimation technique
+   - Consensus through iterative rounds
+
+5. Project Scheduling ⭐
+   - Scheduling Concepts
+   - Gantt Charts
+   - PERT / CPM (Critical Path Method)
+   - Earned Value Analysis (EVA):
+     → EV (Earned Value), PV (Planned Value), AC (Actual Cost)
+     → CPI = EV/AC, SPI = EV/PV
+
+6. Risk Management ⭐
+   - Risk Identification, Analysis, Planning, Monitoring
+   - Types: Project, Product, Business risks
+
+7. Error Tracking
+   - Bug lifecycle & tracking tools
+
+8. Software Configuration Management (SCM) ⭐ (Frequently Asked)
+   - Definition & Role in project development
+   - Key Activities:
+     → Configuration Identification
+     → Version Control
+     → Change Control
+     → Configuration Auditing
+     → Status Reporting
+   - SCM Tools: Git, SVN, etc.
+
+9. Software Maintenance ⭐
+   - Types: Corrective, Adaptive, Perfective, Preventive
+   - Program Evolution Dynamics (Lehman's Laws)
+
+10. Project Planning & CASE Tools
+    - Project Planning Activities
+    - CASE (Computer Aided Software Engineering) Tools:
+      → Upper CASE, Lower CASE, Integrated CASE
+
+================================================================
+TOPIC PRIORITY SUMMARY (Based on Exam Pattern Analysis)
+================================================================
+
+⭐⭐⭐ HIGH PRIORITY (Asked in Minor-1, Minor-2 & Major):
+  - SDLC & Waterfall Model (with diagram)
+  - Functional vs Non-Functional Requirements
+  - Requirement Engineering Process
+  - Feasibility Studies (all types)
+  - Cyclomatic Complexity (all 3 methods + CFG diagram)
+  - Coupling & Cohesion (Low coupling - High cohesion)
+  - Black Box Testing & BVA (Numerical test cases)
+  - COCOMO Model (Numerical - Embedded mode)
+  - Function Point Analysis
+  - Software Configuration Management (SCM)
+
+⭐⭐ MEDIUM PRIORITY:
+  - Prototyping Steps & Types
+  - Halstead's Software Science
+  - Architectural vs Low-Level Design
+  - Modularization & Functional Independence
+  - Top-Down vs Bottom-Up Design
+  - Unit, Integration, System Testing levels
+  - Regression Testing
+  - Debugging Techniques
+  - Decision Tables (with example)
+  - Black Box vs White Box Testing
+
+⭐ STANDARD COVERAGE:
+  - Spiral, Incremental, Evolutionary Models
+  - SRS Document & Components
+  - Structured Analysis & Data Dictionary
+  - Design Structure Charts, Pseudo Codes
+  - Zipf's Law
+  - Delphi Method
+  - Earned Value Analysis
+  - CASE Tools
+  - Lehman's Program Evolution Laws
+
+================================================================
+EXAM PATTERN NOTES
+================================================================
+
+Minor Test-1 (10 Marks, 1 Hr) [Covers Unit I]:
+  - 2 Questions, attempt any 2 parts each (Q.a compulsory)
+  - Q1a (Compulsory - 3 marks): SDLC + Waterfall Model with diagram
+  - Q1b (2 marks): Prototyping steps + Functional & Non-functional Requirements
+  - Q1c (2 marks): Requirements Elicitation & Analysis
+  - Q2a (Compulsory - 3 marks): COCOMO Numerical
+      → E = 2.2 × (KLOC)^1.5 for Embedded systems
+  - Q2b (2 marks): Software Metrics & Measurements
+  - Q2c (2 marks): Feasibility Studies
+  - Tip: Always draw diagrams for SDLC/Waterfall; show full
+    calculation steps in COCOMO numericals
+
+Minor Test-2 (20 Marks, 1 Hr) [Covers Unit II & III]:
+  - 2 Questions, attempt any 2 parts each (Q.a compulsory)
+  - Q1a (Compulsory - 5 marks): Cyclomatic Complexity
+      → Define + all 3 calculation methods + CFG diagram
+  - Q1b (5 marks): Decision Tables with scenario/example
+  - Q1c (5 marks): Modularity, Coupling & Cohesion
+  - Q2a (Compulsory - 5 marks): Test case design using BVC,
+      Robust & Worst-case testing (Numerical)
+  - Q2b (5 marks): Black Box vs White Box Testing
+  - Q2c (5 marks): Short notes - FP Analysis / COCOMO /
+      Defect-Fault-Failure
+  - Tip: Minor-2 is 20 marks (not 10) — prepare more thoroughly
+
+Major Exam (50 Marks, 3 Hrs):
+  - Q1: Any 5 of 7 short parts (2 marks each) = All Units
+  - Q2: Any 2 of 3 parts (5 marks each) = Design (Unit II)
+  - Q3: Any 2 of 3 parts (5 marks each) = Metrics (Unit II)
+  - Q4: Any 2 of 3 parts (5 marks each) = Testing (Unit III)
+  - Q5: Any 2 of 3 parts (5 marks each) = Cost/SCM (Unit IV)
+  - Tip: Always include diagrams (CFG, Waterfall, V-model);
+    show steps in numericals (COCOMO, FP, Cyclomatic)
+
+================================================================
+QUICK REVISION COMPARISONS
+================================================================
+
+Waterfall vs Spiral vs Incremental:
+  - Waterfall: Sequential, no feedback loops, low flexibility
+  - Incremental: Partial deliveries, moderate flexibility
+  - Spiral: Risk-driven, iterative, high flexibility, costly
+
+Black Box vs White Box Testing:
+  - Black Box: Functional, no code knowledge, end-user perspective
+  - White Box: Structural, code knowledge required, developer perspective
+  - Both used simultaneously for complete coverage
+
+Coupling vs Cohesion:
+  - Cohesion: Internal module strength → HIGH is GOOD
+  - Coupling: Inter-module dependency → LOW is GOOD
+  - Goal: Functionally independent modules
+
+Defect vs Fault vs Failure:
+  - Defect: Mistake in code or design
+  - Fault: System in incorrect state due to defect
+  - Failure: Observable incorrect system behavior
+
+Top-Down vs Bottom-Up Design:
+  - Top-Down: Main module first, stubs for lower modules
+  - Bottom-Up: Lower modules first, drivers for testing
+  - Top-Down: Better for early interface testing
+  - Bottom-Up: Better for reusing existing components
+
+COCOMO Modes:
+  - Organic: a=2.4, b=1.05 (small, simple)
+  - Semi-detached: a=3.0, b=1.12 (medium complexity)
+  - Embedded: a=2.2, b=1.20 (complex, real-time systems)
+
+================================================================
+END OF DOCUMENT
+================================================================

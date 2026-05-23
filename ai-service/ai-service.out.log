@@ -1,0 +1,5 @@
+INFO:     127.0.0.1:57114 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57115 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53804 - "GET /subjects?branch=cse&semester=6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53804 - "GET /subjects?branch=cse&semester=6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53804 - "GET /subjects?branch=cse&semester=6 HTTP/1.1" 200 OK

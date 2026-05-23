@@ -1,0 +1,1810 @@
+[
+  {
+    "id": "86c25c9e-9b98-4dca-bfb5-f4ecb318eb0b",
+    "text": "ARTIFICIAL INTELLIGENCE B. Tech. (CSE) - Year III, Semester VI Major Examination: 2024-2025 Previous Year Questions (PYQs) Time: 3 Hours Total Marks: 50 Note: Attempt ALL questions. Q1: 2 marks each | Q2-Q5: 5 marks each (Attempt any 2 parts) Q1. Attempt any Five parts of the following: (All Units) [2 marks each = 10 marks total] a) Analyze and explain how informed and uninformed search algorithms differ, citing examples. b) Compare and evaluate overfitting and underfitting in terms of model performance and generalization. c) Explain the structure of a Hidden Markov Model (HMM) with the help of an example scenario. d) Analyze the impact of Curse of Dimensionality on AI models and suggest ways to mitigate it. e) What is a Constraint Satisfaction Problem (CSP)? Name any two real-life examples. f) Analyze the difference between lemmatization and stemming by applying them to a given text. g) Find out the number of possible hidden state sequences of length \u25a0 with n number of hidden states.",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "AI_Semester6_Major_Exam_PYQs.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\AI_Semester6_Major_Exam_PYQs.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "20255604-b75f-4741-b871-318ba7dd60de",
+    "text": "s. f) Analyze the difference between lemmatization and stemming by applying them to a given text. g) Find out the number of possible hidden state sequences of length \u25a0 with n number of hidden states. Q2. Attempt any Two parts of the following: (Unit-I) [5 marks each] a) (i) Consider the following graph with nodes A (Start), B, C, D, E, F (Finish), and G, and edge weights: \u007f A \u2192 B: 4, A \u2192 C: 3 \u007f B \u2192 C: 6, B \u2192 D: 5 \u007f C \u2192 D: 11, C \u2192 E: 5, C \u2192 G: 2 \u007f D \u2192 E: 5, D \u2192 F: 2, D \u2192 G: 10 \u007f E \u2192 G: 5, G \u2192 F: 3 Heuristic values to F: h(A) = 8, h(B)=7, h(C)=5, h(D)=3, h(E)=4, h(F)=0, h(G)=3. Using A* search, find the shortest path from A to F and its cost. List the nodes expanded in order and their f-scores. [3 marks] (ii) List and briefly explain any four key properties of search algorithms. [2 marks] b) (i) Explain different types of Intelligent agents. [3 marks] (ii) Using Na\u00efve Bayes classification, classify whether the new customer will buy the smartphone. [3 marks] (iii) Explain the role of memb",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "AI_Semester6_Major_Exam_PYQs.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\AI_Semester6_Major_Exam_PYQs.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "75d1f983-401a-4127-9de3-6b96402c59ae",
+    "text": "(i) Explain different types of Intelligent agents. [3 marks] (ii) Using Na\u00efve Bayes classification, classify whether the new customer will buy the smartphone. [3 marks] (iii) Explain the role of membership function in fuzzy logic with example. [2 marks] Q2 (continued) c) You are given the following dataset about whether a person will buy a computer based on Age, Student status, and Credit Rating: ID Age Student Credit Rating Buys Computer 1 Youth No Fair No 2 Youth No Excellent No 3 Middle No Fair Yes 4 Senior Yes Fair Yes 5 Senior No Fair Yes 6 Senior No Fair Yes 7 Senior No Excellent No 8 Middle No Excellent Yes 9 Youth Yes Fair Yes 10 Youth Yes Excellent Yes 11 Senior Yes Excellent Yes Using the ID3 Decision Tree Algorithm, perform the following: i. Compute the entropy of the full dataset for the target attribute Buys Computer. [1 mark] ii. Compute the information gain for each of the attributes: Age, Student, Credit Rating [2 marks] iii. Identify the best attribute to split the da",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "AI_Semester6_Major_Exam_PYQs.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\AI_Semester6_Major_Exam_PYQs.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "09e2a464-e0aa-4416-afd8-c3903fcffd76",
+    "text": "set for the target attribute Buys Computer. [1 mark] ii. Compute the information gain for each of the attributes: Age, Student, Credit Rating [2 marks] iii. Identify the best attribute to split the dataset at the root node based on the maximum information gain. [1 mark] (b) Differentiate between Classification and Regression. [1 mark] Q2 (continued) - Expectation-Maximization & BBN (ii) What is a Bayesian Belief Network (BBN)? Explain its components and how it represents probabilistic relationships. [2 marks] b) (a) What is Expectation-Maximization algorithm? How does it work and what is its usefulness? [2 marks] (b) Briefly describe each step in the life cycle of Natural Language Processing. [3 marks] c) Given the following Hidden Markov Model (HMM): \u007f Hidden states: Rainy, Sunny \u007f Observations: Walk, Shop, Clean \u007f Initial Probabilities (\u03c0): P(Rainy) = 0.6, P(Sunny) = 0.4 Transition Probabilities (A): From/To Rainy Sunny Rainy 0.7 0.3 Sunny 0.4 0.6 Emission Probabilities (B): State Wa",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "AI_Semester6_Major_Exam_PYQs.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\AI_Semester6_Major_Exam_PYQs.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 4
+    }
+  },
+  {
+    "id": "4995757b-3319-4d3c-8c83-a7b5c99021ba",
+    "text": "ations: Walk, Shop, Clean \u007f Initial Probabilities (\u03c0): P(Rainy) = 0.6, P(Sunny) = 0.4 Transition Probabilities (A): From/To Rainy Sunny Rainy 0.7 0.3 Sunny 0.4 0.6 Emission Probabilities (B): State Walk Shop Clean Rainy 0.1 0.4 0.5 Sunny 0.6 0.3 0.1 Observation sequence: Walk, Shop, Clean Use the Viterbi Algorithm to determine the most probable sequence of hidden states for the given observation sequence. Show all necessary steps. [5 marks] Q3. Attempt any Two parts of the following: (Unit-II) [5 marks each] a) Convert the following sentences into First order logic: i. If a person is honest and hardworking, then they are likely to succeed in life. ii. There exists a doctor who treats only patients with rare diseases. iii. No politician can be both completely honest and extremely successful at the same time. iv. There exists a book that explains quantum physics. v. If it rains, then the ground becomes wet. b) (a) What do you understand by the knowledge representation in AI? Analyze and",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "AI_Semester6_Major_Exam_PYQs.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\AI_Semester6_Major_Exam_PYQs.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 5
+    }
+  },
+  {
+    "id": "8113e9a1-62ca-4a3d-a328-0028d68243ce",
+    "text": "at the same time. iv. There exists a book that explains quantum physics. v. If it rains, then the ground becomes wet. b) (a) What do you understand by the knowledge representation in AI? Analyze and compare various knowledge representation techniques used in AI. [5 marks] b) (c) Analyze any three approaches used for representing knowledge under uncertainty. [5 marks] Q3 (continued) - Search Algorithms & Reinforcement Learning c) (i) Define adversarial search and also explain the basic principle of Mini-max algorithm. [2 marks] (ii) Differentiate between Best-First Search and A* Search algorithm. [3 marks] (iii) Differentiate between classical search and adversarial search algorithms with examples. [2 marks] Q4. Attempt any Two parts of the following: (Unit-III) [5 marks each] a) You are given the function: f(x) = \u2212x\u00b2 + 10x Your goal is to maximize f(x) in the range: 0\u2264 x \u22647 Using the Genetic Algorithm approach, perform the following: i. Represent x using a 3-bit binary string. Write a",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "AI_Semester6_Major_Exam_PYQs.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\AI_Semester6_Major_Exam_PYQs.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 6
+    }
+  },
+  {
+    "id": "2ab9cbb1-4c91-47b2-9cf2-8c4641af44ac",
+    "text": "iven the function: f(x) = \u2212x\u00b2 + 10x Your goal is to maximize f(x) in the range: 0\u2264 x \u22647 Using the Genetic Algorithm approach, perform the following: i. Represent x using a 3-bit binary string. Write all possible values of x and corresponding f(x). [1 mark] ii. Consider the following initial population of 4 individuals (in binary): 010, 101, 111, 001. Convert them to decimal and compute their fitness values. [1 mark] iii. Apply roulette wheel selection to choose two parents. Show the selection probability for each individual. [2 marks] iv. Perform single-point crossover between the selected parents at position 2 to generate offspring. [1 mark] b) (i) List and briefly describe three categories of reinforcement learning techniques. [3 marks] (ii) Explain Q-learning with examples. [2 marks] Q5. Attempt any Two parts of the following: (Unit-IV) [5 marks each] a) (i) You are given the following training dataset for predicting whether a customer will buy a new smartphone based on their Age, I",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "AI_Semester6_Major_Exam_PYQs.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\AI_Semester6_Major_Exam_PYQs.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 7
+    }
+  },
+  {
+    "id": "ce626bf7-854c-4ad2-969d-6992869c7181",
+    "text": ". Attempt any Two parts of the following: (Unit-IV) [5 marks each] a) (i) You are given the following training dataset for predicting whether a customer will buy a new smartphone based on their Age, Income, and Gender: ID Age Income Gender Buys Smartphone 1 Youth High Male No 2 Youth High Female No 3 Middle High Male Yes 4 Senior Medium Female Yes 5 Senior Low Male Yes 6 Senior Low Female No 7 Middle Low Male Yes 8 Youth Medium Female No 9 Youth Low Male Yes 10 Senior Medium Male Yes A new customer is interested in buying a smartphone and has the following attributes: Age = Youth, Income = Low and Gender = Female Perform the following: i. Build a Decision Tree for the above dataset. [2 marks] ii. Using k-NN (with k=3), predict whether the new customer will buy a smartphone. [2 marks] iii. Calculate the Euclidean distance between the new customer and each training instance. [1 mark] Q5 (continued) b) (ii) What is a Bayesian Belief Network (BBN)? Explain its components and how it represe",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "AI_Semester6_Major_Exam_PYQs.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\AI_Semester6_Major_Exam_PYQs.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 8
+    }
+  },
+  {
+    "id": "f0b7ee2e-4845-441a-a4d2-c9fc6cf9a5ba",
+    "text": "Calculate the Euclidean distance between the new customer and each training instance. [1 mark] Q5 (continued) b) (ii) What is a Bayesian Belief Network (BBN)? Explain its components and how it represents probabilistic relationships. [2 marks] c) (i) Define adversarial search and also explain the basic principle of Mini-max algorithm. [2 marks] (ii) Differentiate between Best-First Search and A* Search algorithm. [3 marks] (iii) Differentiate between classical search and adversarial search algorithms with examples. [2 marks]",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "AI_Semester6_Major_Exam_PYQs.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\AI_Semester6_Major_Exam_PYQs.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 9
+    }
+  },
+  {
+    "id": "f505a5a8-e6bd-446c-8a7c-1ae9ba5a61bb",
+    "text": "ARTIFICIAL INTELLIGENCE (MINOR-2) B. Tech. (CSE) - Year III, Semester VI Minor-2 Examination: 2024-2025 Time: 1 Hour Total Marks: 20 Instructions: \u007f Attempt ALL questions \u007f Q1(a) is compulsory \u007f Attempt any 2 parts from remaining questions Previous Year Questions (PYQs) Subject Code: BCS-351 Q1(a). Bayesian Belief Network (Compulsory) [5 marks] Consider the following Bayesian Belief Network (BBN) involving five binary variables: Burglary (B), Earthquake (E), Alarm (A), JohnCalls (J), MaryCalls (M). Each node represents a random variable, and the conditional probability tables (CPTs) are provided in the figure. B E P(A|B,E) T T 0.95 T F 0.94 F T 0.29 F F 0.001 (i) What is the probability that the alarm has sounded but neither a burglary nor an earthquake has occurred, and both John and Mary call? [2 marks] (ii) What is the probability that the alarm does not sound even though a burglary occurs, but no earthquake happens, and Mary does not call? [2 marks] (iii) Write the expression for t",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_AI-Minor-2_Embeddable.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_AI-Minor-2_Embeddable.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "372500f5-4ad1-405b-b011-fa37818b22a5",
+    "text": "call? [2 marks] (ii) What is the probability that the alarm does not sound even though a burglary occurs, but no earthquake happens, and Mary does not call? [2 marks] (iii) Write the expression for the joint probability P(B,E,A,J,M). [1 mark] Q1(b). Naive Bayes Classification [4 marks] You are given the following frequency table for fruits categorized by three binary features: Long Not Long Sweet Not Sweet Yellow Not Yellow Total Banana 400 100 350 150 450 50 500 Orange 0 300 150 150 300 0 300 Other 100 100 150 50 50 150 200 Total 500 500 650 350 800 200 1000 A new fruit has the following features: Long = Yes, Sweet = Yes, Yellow = Yes. Using the Naive Bayes classifier, compute the posterior probability for each class. (i) P(Banana | Long, Sweet, Yellow) [2 marks] (ii) P(Orange | Long, Sweet, Yellow) [2 marks] Q1(c). Fuzzy Logic [3 marks] (i) Define fuzzy logic. How does it differ from classical (crisp) logic? [1 mark] (ii) Explain any four basic fuzzy set operations with suitable exa",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_AI-Minor-2_Embeddable.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_AI-Minor-2_Embeddable.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "b674a8f6-1137-49de-af46-ca977474c42f",
+    "text": "eet, Yellow) [2 marks] Q1(c). Fuzzy Logic [3 marks] (i) Define fuzzy logic. How does it differ from classical (crisp) logic? [1 mark] (ii) Explain any four basic fuzzy set operations with suitable examples. [2 marks] Q1(d). Classical Planning Algorithms [3 marks] What is a Classical Planning Algorithm in Artificial Intelligence? Briefly describe any two classical planning algorithms. Q2. Attempt any Two parts of the following Total Marks: 5 (per part) a) Given a dataset, build a Decision Tree using the ID3 algorithm. Compute information gain for each attribute and identify the best root node. Show the tree structure. [5 marks] b) Explain Hidden Markov Models (HMM). Describe the Forward Algorithm and its application in sequence prediction. [5 marks] c) What is Reinforcement Learning? Compare Q-Learning and SARSA algorithms with examples. [5 marks] Q3. Attempt any Two parts of the following Total Marks: 5 (per part) a) Explain A* Search algorithm. How does it differ from Dijkstra's algor",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_AI-Minor-2_Embeddable.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_AI-Minor-2_Embeddable.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "9b9b6875-369d-483e-b3ad-38d78e2c650e",
+    "text": "e Q-Learning and SARSA algorithms with examples. [5 marks] Q3. Attempt any Two parts of the following Total Marks: 5 (per part) a) Explain A* Search algorithm. How does it differ from Dijkstra's algorithm? Provide a detailed example with heuristic function. [5 marks] b) What is Constraint Satisfaction Problem (CSP)? Explain backtracking algorithm with a suitable example. [5 marks] c) Describe Natural Language Processing pipeline. Explain tokenization, POS tagging, and Named Entity Recognition with examples. [5 marks]",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_AI-Minor-2_Embeddable.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_AI-Minor-2_Embeddable.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 4
+    }
+  },
+  {
+    "id": "cb9cd028-fae0-4b60-962f-a8d353c33e84",
+    "text": "B. Tech. Year: 3rd Semester: 6th BCS-351 - Artificial Intelligence Number of Credits: 5 UNIT - I Artificial Intelligence Introduction, Intelligent Agents, Solving Problems by Searching, Beyond Classical Search, Adversarial Search, Constraint Satisfaction Problems. B. Tech. Year: 3rd Semester: 6th BCS-351 - Artificial Intelligence Number of Credits: 5 UNIT - II Knowledge and Reasoning, Logical Agents, First-Order Logic, Inference in First-Order Logic, Classical Planning and Acting in the Real-World, Knowledge Representation, Uncertain Knowledge and Reasoning, Quantifying Uncertainty, Probabilistic Reasoning, Probabilistic Reasoning over Time, Making Simple Decisions, Making Complex Decisions. B. Tech. Year: 3rd Semester: 6th BCS-351 - Artificial Intelligence Number of Credits: 5 UNIT - III Planning and Acting in the Real-World, Definition of Classical Planning, Algorithms for Planning as State-Space Search, Planning Graphs, Classical Planning as Boolean Satisfiability, Representing Temp",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artficial_inteligence_Syllabus.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artficial_inteligence_Syllabus.pdf",
+      "content_type": "syllabus",
+      "priority": 3,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "c019c2f5-7f16-48b3-a4fa-7d2b2073fd92",
+    "text": "Planning and Acting in the Real-World, Definition of Classical Planning, Algorithms for Planning as State-Space Search, Planning Graphs, Classical Planning as Boolean Satisfiability, Representing Temporal and Resource Constraints, Planning and Acting in Nondeterministic Domains. Introduction to Genetic Algorithm and its various applications. Knowledge Representation, Acting under Uncertainty, Probabilistic Reasoning, Time and Uncertainty, Learning from Examples, Knowledge in Learning, Probabilistic Models, Reinforcement Learning, Hidden Markov Models (HMM). B. Tech. Year: 3rd Semester: 6th BCS-351 - Artificial Intelligence Number of Credits: 5 UNIT - IV Forms of Learning, Supervised Learning, Decision Trees, Evaluating and Choosing the Best Hypothesis. Introduction to Fuzzy Logic and its various applications. A Logical Formulation of Learning, Statistical Learning, Naive Bayes Models, Learning with Hidden Data, EM Algorithm, Learning with Complete Data. Natural Language Processing, Com",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artficial_inteligence_Syllabus.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artficial_inteligence_Syllabus.pdf",
+      "content_type": "syllabus",
+      "priority": 3,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "2d757b53-6bf3-4593-b789-96f7d8e5b20e",
+    "text": "arious applications. A Logical Formulation of Learning, Statistical Learning, Naive Bayes Models, Learning with Hidden Data, EM Algorithm, Learning with Complete Data. Natural Language Processing, Communicating, Perceiving, and Acting, Natural Language for Communication, Perception, Robotics.",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artficial_inteligence_Syllabus.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artficial_inteligence_Syllabus.pdf",
+      "content_type": "syllabus",
+      "priority": 3,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "fd21b7f2-3e97-492f-9671-1192eae43b7b",
+    "text": "================================================================ SUBJECT: ARTIFICIAL INTELLIGENCE SUBJECT CODE: BCS-351 BRANCH: B.Tech. (CSE) | Year: III | Semester: VI Credits: 5 ================================================================ ================================================================ UNIT - I: SEARCH ALGORITHMS & INTELLIGENT AGENTS ================================================================ IMPORTANT TOPICS: 1. Artificial Intelligence - Introduction - Definition & Scope of AI - History & Applications of AI - Informed vs Uninformed Search (difference + examples) 2. Intelligent Agents \u2b50 (Asked in Minor-1 & Major) - Definition of an Agent & Intelligent Agent - Types of Intelligent Agents: \u2192 Simple Reflex Agent \u2192 Model-Based Reflex Agent \u2192 Goal-Based Agent \u2192 Utility-Based Agent \u2192 Learning Agent - Agent Environment types: Fully/Partially Observable, Deterministic/Stochastic, Static/Dynamic, Discrete/Continuous 3. Uninformed Search Algorithms - BFS (Breadth-Firs",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "34abf1d5-27c4-41eb-8d14-5340027d23a7",
+    "text": "ty-Based Agent \u2192 Learning Agent - Agent Environment types: Fully/Partially Observable, Deterministic/Stochastic, Static/Dynamic, Discrete/Continuous 3. Uninformed Search Algorithms - BFS (Breadth-First Search) - DFS (Depth-First Search) - Uniform Cost Search (UCS) \u2b50 (Numerical in Minor-1) \u2192 Expands node with lowest path cost g(n) \u2192 Always finds optimal solution \u2192 Example: S\u2192A(1)\u2192D(2)\u2192C(3)\u2192G(5) is cheaper than S\u2192G(12) 4. Informed Search Algorithms \u2b50\u2b50 (Compulsory in Minor-1) - Best First Search (Greedy) \u2192 Expands node with lowest h(n) only \u2192 Not always optimal - A* Search Algorithm \u2b50\u2b50 (Numerical - MUST PRACTISE) \u2192 f(n) = g(n) + h(n) (g = cost so far, h = heuristic estimate to goal) \u2192 Optimal & Complete if h(n) is admissible \u2192 Step-by-step: Maintain OPEN & CLOSED lists \u2192 Example Numerical: Graph: s\u2192a(3), s\u2192b(2), a\u2192b(3), a\u2192c(1), b\u2192d(3), b\u2192e(5), c\u2192d(2) Heuristics: h(s)=1, h(a)=3, h(b)=3, h(c)=0, h(d)=0 Path: s\u2192a\u2192c\u2192d, f = 3+1+2 + 0 = 6 (optimal) - A* vs Best First Search Comparison: \u2192 Optima",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "57700aec-e542-4cd5-9668-46d30e89752e",
+    "text": "aph: s\u2192a(3), s\u2192b(2), a\u2192b(3), a\u2192c(1), b\u2192d(3), b\u2192e(5), c\u2192d(2) Heuristics: h(s)=1, h(a)=3, h(b)=3, h(c)=0, h(d)=0 Path: s\u2192a\u2192c\u2192d, f = 3+1+2 + 0 = 6 (optimal) - A* vs Best First Search Comparison: \u2192 Optimality: A* (Yes), BFS-Greedy (No) \u2192 Completeness: A* (Yes), BFS-Greedy (No) \u2192 Time/Space: A* uses more memory 5. Beyond Classical Search - Hill Climbing (Local Search) - Simulated Annealing - Beam Search 6. Adversarial Search \u2b50 (Asked in Major) - Definition: Search in multi-agent competitive environments - Mini-Max Algorithm: \u2192 MAX player maximizes score, MIN player minimizes \u2192 Recursively evaluates game tree \u2192 Optimal strategy for 2-player zero-sum games - Alpha-Beta Pruning: \u2192 Prunes branches that cannot affect final decision \u2192 Reduces nodes evaluated without changing result - Classical Search vs Adversarial Search comparison 7. Constraint Satisfaction Problems (CSP) \u2b50 (Frequently Asked) - Definition: Variables, Domains, Constraints - Real-life examples: Map coloring, N-Queens, Sudoku - Ba",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "d78a4663-ae5f-445d-bb3d-abc49df9b949",
+    "text": "vs Adversarial Search comparison 7. Constraint Satisfaction Problems (CSP) \u2b50 (Frequently Asked) - Definition: Variables, Domains, Constraints - Real-life examples: Map coloring, N-Queens, Sudoku - Backtracking Algorithm for CSP: \u2192 Assign value \u2192 Check constraints \u2192 Backtrack if fail - Forward Checking & Arc Consistency ================================================================ UNIT - II: KNOWLEDGE REPRESENTATION & REASONING ================================================================ IMPORTANT TOPICS: 1. Knowledge Representation \u2b50 (Asked in Minor-1 & Major) - Definition & Need for Knowledge Representation - Methods/Techniques: \u2192 Logical Representation (Propositional & FOL) \u2192 Semantic Networks \u2192 Frames \u2192 Production Rules \u2192 Ontologies - Comparison of techniques - Knowledge Representation under Uncertainty 2. Logical Agents - Propositional Logic - Inference Rules: Modus Ponens, Resolution 3. First-Order Logic (FOL) \u2b50\u2b50 (Compulsory in Minor-1 & Major) - Syntax: Constants, Variabl",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 4
+    }
+  },
+  {
+    "id": "6652f809-19fe-4a1b-a4eb-56c4fea29574",
+    "text": "ntation under Uncertainty 2. Logical Agents - Propositional Logic - Inference Rules: Modus Ponens, Resolution 3. First-Order Logic (FOL) \u2b50\u2b50 (Compulsory in Minor-1 & Major) - Syntax: Constants, Variables, Predicates, Functions, Quantifiers (\u2200 - Universal, \u2203 - Existential) - Converting English to FOL \u2b50 (Numerical - MUST PRACTISE) \u2192 \"Every student passed\" \u2192 \u2200x Student(x) \u2192 Passed(x) \u2192 \"There exists a number > 10\" \u2192 \u2203x Number(x) \u2227 Greater(x,10) \u2192 \"No dogs can fly\" \u2192 \u2200x Dog(x) \u2192 \u00acFly(x) \u2192 \"No one at two places\" \u2192 \u2200x \u2200t \u00ac(At(x,p1,t) \u2227 At(x,p2,t)) \u2192 \"Honest & hardworking \u2192 succeed\" \u2192 \u2200x Honest(x) \u2227 Hardworking(x) \u2192 Succeed(x) - Unification & Resolution in FOL 4. Inference in First-Order Logic \u2b50 - Forward Chaining: \u2192 Data-driven, bottom-up reasoning \u2192 Start from known facts \u2192 derive new facts - Backward Chaining: \u2192 Goal-driven, top-down reasoning \u2192 Start from goal \u2192 find supporting facts - Forward vs Backward Chaining Comparison (with example) 5. Classical Planning - STRIPS Representation - Pl",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 5
+    }
+  },
+  {
+    "id": "2b6f689f-2bd3-44b2-856e-e8225c75911a",
+    "text": "ckward Chaining: \u2192 Goal-driven, top-down reasoning \u2192 Start from goal \u2192 find supporting facts - Forward vs Backward Chaining Comparison (with example) 5. Classical Planning - STRIPS Representation - Planning as State-Space Search - Planning Graphs (Graphplan) - Boolean Satisfiability approach 6. Uncertain Knowledge & Reasoning - Need for probabilistic reasoning - Approaches to handle uncertainty: \u2192 Probability Theory \u2192 Bayesian Reasoning \u2192 Fuzzy Logic \u2192 Dempster-Shafer Theory 7. Probabilistic Reasoning \u2b50 - Basic Probability: P(A), P(A|B), Bayes' Theorem \u2192 P(A|B) = P(B|A) \u00d7 P(A) / P(B) - Joint Probability Distribution 8. Bayesian Belief Network (BBN) \u2b50\u2b50 (Compulsory in Minor-2 & Major) - Definition: Directed Acyclic Graph (DAG) of random variables - Components: \u2192 Nodes (random variables) \u2192 Directed edges (causal relationships) \u2192 Conditional Probability Tables (CPT) - Joint Probability Expression: \u2192 P(B,E,A,J,M) = P(B)\u00b7P(E)\u00b7P(A|B,E)\u00b7P(J|A)\u00b7P(M|A) - Numericals using CPTs \u2b50 (MUST PRACTISE) \u2192",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 6
+    }
+  },
+  {
+    "id": "b302271f-49a9-45a8-9882-e5513a7b3179",
+    "text": "rected edges (causal relationships) \u2192 Conditional Probability Tables (CPT) - Joint Probability Expression: \u2192 P(B,E,A,J,M) = P(B)\u00b7P(E)\u00b7P(A|B,E)\u00b7P(J|A)\u00b7P(M|A) - Numericals using CPTs \u2b50 (MUST PRACTISE) \u2192 Classic: Burglary-Earthquake-Alarm-JohnCalls-MaryCalls \u2192 P(A=T, B=F, E=F) = P(A|B=F,E=F) \u00d7 P(B=F) \u00d7 P(E=F) = 0.001 \u00d7 0.999 \u00d7 0.998 \u2248 0.000999 9. Making Decisions - Simple & Complex Decision Making - Utility Theory: Expected Utility = \u03a3 P(outcome) \u00d7 U(outcome) ================================================================ UNIT - III: PLANNING, GENETIC ALGORITHMS & LEARNING MODELS ================================================================ IMPORTANT TOPICS: 1. Planning in Non-Deterministic Domains - Temporal & Resource Constraints - Acting under Uncertainty 2. Genetic Algorithm (GA) \u2b50\u2b50 (Numerical in Major) - Inspiration: Darwinian Evolution - Key Components: \u2192 Chromosome (binary string representation) \u2192 Population \u2192 Fitness Function \u2192 Selection (Roulette Wheel, Tournament) \u2192 Crossove",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 7
+    }
+  },
+  {
+    "id": "c8fc12aa-3852-43db-af97-6bb2d0bfd4c5",
+    "text": "Numerical in Major) - Inspiration: Darwinian Evolution - Key Components: \u2192 Chromosome (binary string representation) \u2192 Population \u2192 Fitness Function \u2192 Selection (Roulette Wheel, Tournament) \u2192 Crossover (Single-point, Two-point) \u2192 Mutation - Steps of GA: 1. Initialize Population 2. Evaluate Fitness 3. Selection 4. Crossover 5. Mutation 6. Repeat until termination - Numerical Example: Maximize f(x) = -x\u00b2 + 10x, range [0,7] \u2192 3-bit binary: 000=0, 001=1, ..., 111=7 \u2192 Population: 010(2), 101(5), 111(7), 001(1) \u2192 Fitness: f(2)=16, f(5)=25, f(7)=21, f(1)=9 \u2192 Roulette probabilities: 16/71, 25/71, 21/71, 9/71 - Applications of GA 3. Reinforcement Learning (RL) \u2b50 (Asked in Minor-2 & Major) - Definition: Agent learns by reward/punishment - Components: Agent, Environment, State, Action, Reward - Categories of RL: \u2192 Model-Based, Model-Free, Value-Based - Q-Learning \u2b50: \u2192 Off-policy, model-free algorithm \u2192 Q(s,a) \u2190 Q(s,a) + \u03b1[r + \u03b3\u00b7max Q(s',a') - Q(s,a)] \u2192 Builds Q-table of state-action values - SARS",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 8
+    }
+  },
+  {
+    "id": "d52a78c8-6400-47db-98c2-c37152397557",
+    "text": "ories of RL: \u2192 Model-Based, Model-Free, Value-Based - Q-Learning \u2b50: \u2192 Off-policy, model-free algorithm \u2192 Q(s,a) \u2190 Q(s,a) + \u03b1[r + \u03b3\u00b7max Q(s',a') - Q(s,a)] \u2192 Builds Q-table of state-action values - SARSA: \u2192 On-policy algorithm \u2192 Q(s,a) \u2190 Q(s,a) + \u03b1[r + \u03b3\u00b7Q(s',a') - Q(s,a)] - Q-Learning vs SARSA Comparison: \u2192 Q-Learning: Off-policy, learns optimal Q regardless of policy \u2192 SARSA: On-policy, learns Q for current policy 4. Hidden Markov Models (HMM) \u2b50\u2b50 (Asked in Minor-2 & Major) - Definition & Structure: \u2192 Hidden States (not directly observable) \u2192 Observations (visible outputs) \u2192 Initial Probabilities (\u03c0) \u2192 Transition Probabilities (A matrix) \u2192 Emission Probabilities (B matrix) - Three Problems of HMM: \u2192 Evaluation: Forward Algorithm \u2192 Decoding: Viterbi Algorithm \u2b50 (Numerical) \u2192 Learning: Baum-Welch Algorithm - Viterbi Algorithm Numerical \u2b50 (MUST PRACTISE): \u2192 States: Rainy, Sunny | Obs: Walk, Shop, Clean \u2192 Calculate most probable hidden state sequence \u2192 \u03b4(t,s) = max[\u03b4(t-1,s') \u00d7 A(s'\u2192s)] \u00d7 B(",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 9
+    }
+  },
+  {
+    "id": "c726e197-a7cc-4c34-98d2-757b396676cc",
+    "text": "elch Algorithm - Viterbi Algorithm Numerical \u2b50 (MUST PRACTISE): \u2192 States: Rainy, Sunny | Obs: Walk, Shop, Clean \u2192 Calculate most probable hidden state sequence \u2192 \u03b4(t,s) = max[\u03b4(t-1,s') \u00d7 A(s'\u2192s)] \u00d7 B(s,obs_t) - Number of hidden sequences of length T with n states = n^T 5. Probabilistic Models & Learning - Naive Bayes Model \u2b50\u2b50 (Numerical in Minor-2 & Major) \u2192 Assumes feature independence given class \u2192 P(class|features) \u221d P(class) \u00d7 \u03a0P(feature_i|class) \u2192 Numerical: Fruit classification (Long, Sweet, Yellow) P(Banana|L,S,Y) \u221d P(Banana) \u00d7 P(L|B) \u00d7 P(S|B) \u00d7 P(Y|B) = 500/1000 \u00d7 400/500 \u00d7 350/500 \u00d7 450/500 - EM (Expectation-Maximization) Algorithm \u2b50 \u2192 Used for learning with hidden/incomplete data \u2192 E-Step: Estimate expected values of hidden variables \u2192 M-Step: Maximize likelihood given expected values \u2192 Iterate until convergence ================================================================ UNIT - IV: MACHINE LEARNING, FUZZY LOGIC & NLP ======================================================",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 10
+    }
+  },
+  {
+    "id": "a235416c-631c-4072-bec3-9b7f17a4897c",
+    "text": "alues \u2192 Iterate until convergence ================================================================ UNIT - IV: MACHINE LEARNING, FUZZY LOGIC & NLP ================================================================ IMPORTANT TOPICS: 1. Forms of Learning - Supervised Learning: Labeled data, predict output - Unsupervised Learning: Unlabeled data, find patterns - Reinforcement Learning: Learn from rewards - Semi-supervised Learning 2. Decision Trees \u2b50\u2b50 (Numerical in Minor-2 & Major) - ID3 Algorithm: \u2192 Select attribute with highest Information Gain as root \u2192 Entropy: H(S) = -\u03a3 p_i \u00d7 log2(p_i) \u2192 Information Gain: IG(S,A) = H(S) - \u03a3(|Sv|/|S|)\u00d7H(Sv) - Numerical Steps: 1. Compute entropy of full dataset 2. Compute IG for each attribute 3. Split on attribute with max IG 4. Repeat recursively - Overfitting vs Underfitting \u2b50: \u2192 Overfitting: Model too complex, fits training noise \u2192 Underfitting: Model too simple, misses patterns \u2192 Solutions: Pruning, Cross-validation, Regularization 3. Classification",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 11
+    }
+  },
+  {
+    "id": "580c754b-7efd-407a-8e93-cc9a9770968d",
+    "text": "ing vs Underfitting \u2b50: \u2192 Overfitting: Model too complex, fits training noise \u2192 Underfitting: Model too simple, misses patterns \u2192 Solutions: Pruning, Cross-validation, Regularization 3. Classification vs Regression - Classification: Discrete output (Yes/No, Cat/Dog) - Regression: Continuous output (price, temperature) 4. k-Nearest Neighbors (k-NN) \u2b50 (Numerical in Major) - Classify based on k nearest training examples - Euclidean Distance: d = \u221a\u03a3(xi - yi)\u00b2 - Choose k (odd number to avoid ties) - Curse of Dimensionality: Distance becomes meaningless in very high dimensions 5. Evaluating Hypotheses - Bias-Variance Tradeoff - Cross-Validation - Precision, Recall, F1-Score, Accuracy 6. Fuzzy Logic \u2b50 (Asked in Minor-2 & Major) - Definition: Deals with degrees of truth (0 to 1) - Crisp Logic vs Fuzzy Logic: \u2192 Crisp: Binary (True/False, 0 or 1) \u2192 Fuzzy: Partial membership (0.0 to 1.0) - Membership Function: Defines degree of membership \u2192 Types: Triangular, Trapezoidal, Gaussian - Fuzzy Set Oper",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 12
+    }
+  },
+  {
+    "id": "138fbc6a-b320-46b7-bc11-d62016418b83",
+    "text": "zzy Logic: \u2192 Crisp: Binary (True/False, 0 or 1) \u2192 Fuzzy: Partial membership (0.0 to 1.0) - Membership Function: Defines degree of membership \u2192 Types: Triangular, Trapezoidal, Gaussian - Fuzzy Set Operations: \u2192 Union: \u03bc(A\u222aB) = max(\u03bcA, \u03bcB) \u2192 Intersection: \u03bc(A\u2229B) = min(\u03bcA, \u03bcB) \u2192 Complement: \u03bc(\u0100) = 1 - \u03bcA \u2192 Difference: \u03bc(A-B) = min(\u03bcA, 1-\u03bcB) - Applications: Control systems, medical diagnosis, image processing 7. Statistical Learning - Naive Bayes Models (see Unit III) - Learning with Complete & Hidden Data - EM Algorithm (see Unit III) 8. Natural Language Processing (NLP) \u2b50 (Asked in Major) - NLP Pipeline / Life Cycle Steps: 1. Text Acquisition 2. Tokenization: Split text into words/tokens 3. Stop Word Removal 4. Stemming: Reduce word to root form (running\u2192run) 5. Lemmatization: Dictionary-based root (better\u2192good) 6. POS Tagging: Assign part-of-speech labels 7. Named Entity Recognition (NER): Identify entities (person, place, organization) 8. Parsing & Semantic Analysis 9. Pragmatic Analys",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 13
+    }
+  },
+  {
+    "id": "3f382790-7890-4fb9-9600-537964092144",
+    "text": "ed root (better\u2192good) 6. POS Tagging: Assign part-of-speech labels 7. Named Entity Recognition (NER): Identify entities (person, place, organization) 8. Parsing & Semantic Analysis 9. Pragmatic Analysis - Stemming vs Lemmatization \u2b50: \u2192 Stemming: Fast, crude, may not give real words \u2192 Lemmatization: Slower, accurate, gives real words - Applications: Chatbots, Translation, Sentiment Analysis 9. Robotics & Perception (Overview) - Perception in AI - Sensors & Actuators - Robot navigation & path planning ================================================================ TOPIC PRIORITY SUMMARY (Based on Exam Pattern Analysis) ================================================================ \u2b50\u2b50\u2b50 HIGH PRIORITY (Asked in Minor-1, Minor-2 & Major): - A* Search Algorithm (Numerical - step by step) - Uniform Cost Search (Numerical) - FOL Conversion from English sentences (Numerical) - Bayesian Belief Network - BBN (Numerical with CPT) - Naive Bayes Classification (Numerical) - Decision Tree - ID3 Alg",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 14
+    }
+  },
+  {
+    "id": "5a22d18f-cca6-4ef5-9592-ce1ee89e1106",
+    "text": "form Cost Search (Numerical) - FOL Conversion from English sentences (Numerical) - Bayesian Belief Network - BBN (Numerical with CPT) - Naive Bayes Classification (Numerical) - Decision Tree - ID3 Algorithm (Numerical - entropy + IG) - Cyclomatic Complexity / Viterbi Algorithm (Numerical) - Hidden Markov Models (HMM) - Viterbi (Numerical) - Genetic Algorithm (Numerical - fitness, selection, crossover) - Fuzzy Logic (definition, crisp vs fuzzy, operations) \u2b50\u2b50 MEDIUM PRIORITY: - Intelligent Agents (types & environments) - A* vs Best First Search comparison - Constraint Satisfaction Problems + Backtracking - Knowledge Representation techniques - Forward vs Backward Chaining - Mini-Max Algorithm + Alpha-Beta Pruning - Q-Learning vs SARSA comparison - EM Algorithm - NLP Pipeline (tokenization, POS, NER) - Overfitting vs Underfitting - k-NN Algorithm (Euclidean distance numerical) \u2b50 STANDARD COVERAGE: - Informed vs Uninformed Search (overview) - Classical Planning (STRIPS, Planning Graphs) -",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 15
+    }
+  },
+  {
+    "id": "cf61e41d-06aa-422c-ad9e-f897c99e22bb",
+    "text": "POS, NER) - Overfitting vs Underfitting - k-NN Algorithm (Euclidean distance numerical) \u2b50 STANDARD COVERAGE: - Informed vs Uninformed Search (overview) - Classical Planning (STRIPS, Planning Graphs) - Hill Climbing & Simulated Annealing - Utility Theory & Decision Making - Statistical Learning - Robotics & Perception - Lemmatization vs Stemming ================================================================ EXAM PATTERN NOTES ================================================================ Minor Test-1 (10 Marks, 1 Hr) [Covers Unit I & II]: - 2 Questions, attempt any 2 parts each (Q.a compulsory) - Q1a (Compulsory - 5 marks): (i) A* Algorithm Numerical [3 marks] (ii) A* vs Best First Search comparison [2 marks] - Q1b (3 marks): Intelligent Agents - types & definition - Q1c (3 marks): Uniform Cost Search Numerical - Q2a (Compulsory - 4 marks): FOL conversion (4 sentences) - Q2b (3 marks): Knowledge Representation - methods - Q2c (3 marks): Forward vs Backward Chaining with example - Ti",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 16
+    }
+  },
+  {
+    "id": "600fb1b4-465b-474a-89ae-05466eec9275",
+    "text": "orm Cost Search Numerical - Q2a (Compulsory - 4 marks): FOL conversion (4 sentences) - Q2b (3 marks): Knowledge Representation - methods - Q2c (3 marks): Forward vs Backward Chaining with example - Tip: Always show OPEN/CLOSED list expansion in A* numerical; show all steps with f(n)=g(n)+h(n) for each node Minor Test-2 (20 Marks, 1 Hr) [Covers Unit II, III & IV]: - Q1a (Compulsory - 5 marks): BBN Numerical (CPT-based) \u2192 Joint probability expression + probability calculations - Q1b (4 marks): Naive Bayes Classification Numerical - Q1c (3 marks): Fuzzy Logic - definition + 4 operations - Q1d (3 marks): Classical Planning Algorithms - Q2 - Any 2 of 3 (5 marks each): \u2192 Decision Tree (ID3) Numerical \u2192 HMM - Forward Algorithm & sequence prediction \u2192 Reinforcement Learning - Q-Learning vs SARSA - Q3 - Any 2 of 3 (5 marks each): \u2192 A* Search with detailed example \u2192 CSP + Backtracking with example \u2192 NLP Pipeline explanation - Tip: Minor-2 is 20 marks \u2014 numericals are central; practise BBN, Naive",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 17
+    }
+  },
+  {
+    "id": "0cd9217f-d363-4e4d-83d7-6e45226edde8",
+    "text": "Q3 - Any 2 of 3 (5 marks each): \u2192 A* Search with detailed example \u2192 CSP + Backtracking with example \u2192 NLP Pipeline explanation - Tip: Minor-2 is 20 marks \u2014 numericals are central; practise BBN, Naive Bayes & HMM Viterbi thoroughly Major Exam (50 Marks, 3 Hrs): - Q1: Any 5 of 7 short parts (2 marks each) = All Units - Q2: Any 2 of 3 parts (5 marks each) = Unit I (Search + Agents) - Q3: Any 2 of 3 parts (5 marks each) = Unit II (KR + FOL + BBN) - Q4: Any 2 of 3 parts (5 marks each) = Unit III (GA + RL + HMM) - Q5: Any 2 of 3 parts (5 marks each) = Unit IV (ML + NLP) - Tip: At least 2-3 numericals appear in every major exam; always write formulas before substituting values ================================================================ QUICK REVISION: KEY FORMULAS ================================================================ A* Search: f(n) = g(n) + h(n) g(n) = cost from start to n h(n) = heuristic estimate from n to goal Entropy (ID3): H(S) = -\u03a3 p_i \u00d7 log2(p_i) Information Gain (ID3",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 18
+    }
+  },
+  {
+    "id": "58065a39-3963-4f99-9685-426e75109c38",
+    "text": "====================================== A* Search: f(n) = g(n) + h(n) g(n) = cost from start to n h(n) = heuristic estimate from n to goal Entropy (ID3): H(S) = -\u03a3 p_i \u00d7 log2(p_i) Information Gain (ID3): IG(S,A) = H(S) - \u03a3 (|Sv|/|S|) \u00d7 H(Sv) Naive Bayes: P(C|x1,x2,...xn) \u221d P(C) \u00d7 P(x1|C) \u00d7 P(x2|C) \u00d7 ... \u00d7 P(xn|C) Bayes' Theorem: P(A|B) = P(B|A) \u00d7 P(A) / P(B) Q-Learning Update: Q(s,a) \u2190 Q(s,a) + \u03b1[r + \u03b3\u00b7max Q(s',a') - Q(s,a)] SARSA Update: Q(s,a) \u2190 Q(s,a) + \u03b1[r + \u03b3\u00b7Q(s',a') - Q(s,a)] Viterbi (HMM): \u03b4(t,s) = max[\u03b4(t-1,s') \u00d7 A(s'\u2192s)] \u00d7 B(s, obs_t) HMM Hidden Sequences: Number = n^T (n = states, T = sequence length) Euclidean Distance (k-NN): d = \u221a\u03a3(xi - yi)\u00b2 Genetic Algorithm Fitness Selection (Roulette): P(individual_i) = fitness_i / \u03a3(all fitness values) ================================================================ QUICK REVISION: KEY COMPARISONS ================================================================ A* vs Best First Search: - A*: f(n)=g(n)+h(n), optimal, complete, more memo",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 19
+    }
+  },
+  {
+    "id": "99ebf3b7-d973-46e4-8a8b-62af3deb5001",
+    "text": "=========================== QUICK REVISION: KEY COMPARISONS ================================================================ A* vs Best First Search: - A*: f(n)=g(n)+h(n), optimal, complete, more memory - BFS-Greedy: f(n)=h(n) only, not optimal, not complete Informed vs Uninformed Search: - Informed: Uses heuristic h(n) \u2192 A*, Best First - Uninformed: No heuristic \u2192 BFS, DFS, UCS Forward vs Backward Chaining: - Forward: Facts \u2192 Goal (data-driven) - Backward: Goal \u2192 Facts (goal-driven) Q-Learning vs SARSA: - Q-Learning: Off-policy, learns max Q regardless of action taken - SARSA: On-policy, learns Q for action actually taken Fuzzy vs Crisp Logic: - Crisp: True(1) or False(0) only - Fuzzy: Any value between 0.0 and 1.0 Stemming vs Lemmatization: - Stemming: Fast, crude (studies\u2192studi), may not be real word - Lemmatization: Slow, accurate (better\u2192good), real word Overfitting vs Underfitting: - Overfitting: Low training error, high test error (too complex) - Underfitting: High training erro",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 20
+    }
+  },
+  {
+    "id": "a9f61a54-9703-41c7-a093-fc7271ccfa00",
+    "text": "t be real word - Lemmatization: Slow, accurate (better\u2192good), real word Overfitting vs Underfitting: - Overfitting: Low training error, high test error (too complex) - Underfitting: High training error, high test error (too simple) ================================================================ END OF DOCUMENT ================================================================",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 21
+    }
+  },
+  {
+    "id": "16efa724-2cbd-450f-968e-faa5746c7db5",
+    "text": "BCS-351 B.Tech (CSE) | Year: III | Semester: VI Minor-1 Test: 2024-2025 Artificial Intelligence Time: 1 Hour Max. Marks: (as per paper) Note: Attempt ALL questions. Q1 Attempt any Two parts of the following. Q.1(a) is compulsory. (a) [Marks: 5] (i) Find the optimal path from Source s to Destination d using the A* algorithm. Heuristic values have been provided in the table as shown below. [3 marks] Graph edges (with costs): s\u2192a (3), s\u2192b (2), a\u2192b (3), a\u2192c (1), b\u2192d (3), b\u2192e (5), c\u2192d (2) Heuristic values: h(s) = 1, h(a) = 3, h(b) = 3, h(c) = 0, h(d) = 0 (ii) Compare A* and Best First Search algorithm in terms of optimality, completeness, time and space complexity. [2 marks] (b) What are Intelligent Agents? How many different types of intelligent agents are there? [Marks: 3] (c) Find the best path from Source S to Destination G using the Uniform Cost Search algorithm. Graph edges (with costs): S\u2192A (1), S\u2192C (1), S\u2192G (12), A\u2192B (3), A\u2192D (1), B\u2192G (3), C\u2192D (1), C\u2192G (2), D\u2192B (3) [Marks: 3] BCS-35",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Minor1.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Minor1.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "d6b2d51d-eec1-4311-8a29-92ec709133f3",
+    "text": "ath from Source S to Destination G using the Uniform Cost Search algorithm. Graph edges (with costs): S\u2192A (1), S\u2192C (1), S\u2192G (12), A\u2192B (3), A\u2192D (1), B\u2192G (3), C\u2192D (1), C\u2192G (2), D\u2192B (3) [Marks: 3] BCS-351 | Artificial Intelligence | Minor-1 Test 2024-2025 Q2 Attempt any Two parts of the following. Q.2(a) is compulsory. (a) Convert the following English sentences into First-Order Logic (FOL): i. Every student in the class passed the exam. ii. There exists a number that is greater than 10. iii. No dogs can fly. iv. No one can be at two places at the same time. [Marks: 4] (b) What do you understand by knowledge representation in AI? What are the different methods to represent knowledge in AI? [Marks: 3] (c) Differentiate between Forward Chaining and Backward Chaining with a suitable example. [Marks: 3]",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-351_Artificial_Intelligence_Minor1.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\artificial_intelligence_BCS_351\\BCS-351_Artificial_Intelligence_Minor1.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Artificial Intelligence",
+      "subject_code": "BCS-351",
+      "subject_slug": "artificial-intelligence",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "3cb620f5-4164-4354-bac9-32196ddf97ff",
+    "text": "BHM-354 B. Tech. (CS, ITCA, ECE) Year: 3rd Semester: 6th Test-II (Examination): 2024-2025 BUSINESS MANAGEMENT Time: 1 Hr. Note: Attempt ALL questions. ALL questions carry equal marks. Attempt any Two parts of the following. Q. (a) is compulsory. Q.1(a) Define the characteristic of good planning. Discuss its nature and scope in business management? (Compulsory) [6] Q.1(b) Explain the process of MBO and MBE. What are the key elements involved in business setting? [4] Q.1(c) What is communication? Outline the importance and its types? [4] Attempt any Two parts of the following. Q. (a) is compulsory. Q.2(a) Discuss the importance of organisation. What procedures are involved in organisational structure? (Compulsory) [6] Q.2(b) Explain the staffing function. How does it work in business management? [4] Q.2(c) What is span of management? Discuss the Centralisation vs Decentralisation. [4]",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-254_M2_Business_Management_minor2.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-254_M2_Business_Management_minor2.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "d51c2c13-d811-4d0a-9bc6-08b92f7e1eeb",
+    "text": "================================================================ SUBJECT: BUSINESS MANAGEMENT SUBJECT CODE: BHM-354 BRANCH: B.Tech. (CS, IT/CA, ECE) | Year: III | Semester: VI Credits: 2 ================================================================ ================================================================ UNIT - I: INTRODUCTION TO BUSINESS ================================================================ IMPORTANT TOPICS: 1. Business - Basics \u2b50 - Meaning & Definition of Business - Need for Business - Nature of Business - Scope of Business - Objectives of Business 2. Qualities of a Successful Businessman \u2b50 (Frequently Asked) - Vision, Risk-taking ability, Leadership, Communication, Decision-making, Integrity, Adaptability - Relation to engineering/start-up environment 3. Forms of Business Ownership \u2b50 (Frequently Asked) - Private Sector: Sole Proprietorship, Partnership, Company - Public Sector Undertakings (PSU) - Joint Sector Undertakings - Differences & Features of each 4. Pu",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_Business_Management_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_Business_Management_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "86c01ce6-339d-4508-b687-e1860ff9cbf3",
+    "text": "usiness Ownership \u2b50 (Frequently Asked) - Private Sector: Sole Proprietorship, Partnership, Company - Public Sector Undertakings (PSU) - Joint Sector Undertakings - Differences & Features of each 4. Public-Private Partnership (PPP) \u2b50 - Meaning & Concept - Models of PPP (BOT, BOOT, etc.) - Advantages & Applications 5. NGO - Meaning Only (as per syllabus) ================================================================ UNIT - II: MANAGEMENT THOUGHT & PRINCIPLES ================================================================ IMPORTANT TOPICS: 1. Management - Introduction - Meaning & Definition - Characteristics of Management - Emergence of Management Thought 2. Scientific Management \u2b50 (Frequently Asked) - F.W. Taylor's principles - Key contributions: Time study, Motion study, Piece-rate system - Difference between Scientific Management & Bureaucracy 3. Bureaucracy \u2b50 - Max Weber's concept - Features: Hierarchy, Rules, Impersonality, Division of Labour - Scientific Management vs Bureaucracy",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_Business_Management_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_Business_Management_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "0ed2b2cf-a8a7-4e84-95f2-ed829fba955e",
+    "text": "m - Difference between Scientific Management & Bureaucracy 3. Bureaucracy \u2b50 - Max Weber's concept - Features: Hierarchy, Rules, Impersonality, Division of Labour - Scientific Management vs Bureaucracy (Comparison Table) 4. Administrative Theories of Management - Henri Fayol's 14 Principles of Management \u2b50 \u2192 Division of Work, Authority & Responsibility, Discipline, Unity of Command, Unity of Direction, Scalar Chain, Equity, Initiative, Esprit de Corps, etc. 5. Social Responsibility of Management \u2b50 (Frequently Asked) - Responsibility towards: Shareholders, Employees, Customers, Society, Government 6. Business Ethics \u2b50 (Frequently Asked) - Meaning & Importance - Principles of Business Ethics - Why ethics matters in business management ================================================================ UNIT - III: PLANNING, DECISION MAKING & COMMUNICATION ================================================================ IMPORTANT TOPICS: 1. Planning \u2b50 (Compulsory in Minor Test) - Meaning & Def",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_Business_Management_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_Business_Management_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "669c92a4-60f0-4c06-b61e-f9a5cf9f606d",
+    "text": "====== UNIT - III: PLANNING, DECISION MAKING & COMMUNICATION ================================================================ IMPORTANT TOPICS: 1. Planning \u2b50 (Compulsory in Minor Test) - Meaning & Definition - Characteristics of a Good Plan: \u2192 Goal-oriented, Flexible, Precise, Time-bound, Comprehensive, Practical - Planning Process (Steps) - Types of Plans: Strategic, Tactical, Operational, Standing, Single-use plans 2. MBO & MBE \u2b50 (Frequently Asked) - MBO (Management By Objectives): \u2192 Concept by Peter Drucker \u2192 Process: Goal Setting \u2192 Action Planning \u2192 Review \u2192 Key Elements: Participation, Specific Goals, Feedback - MBE (Management By Exception): \u2192 Focus only on significant deviations \u2192 Saves managerial time - Key Differences between MBO and MBE 3. Decision Making \u2b50 - Meaning & Definition - Types of Decisions: \u2192 Programmed vs Non-Programmed \u2192 Strategic vs Operational \u2192 Individual vs Group - Steps in Decision Making: 1. Identify the Problem 2. Gather Information 3. Identify Alternative",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_Business_Management_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_Business_Management_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 4
+    }
+  },
+  {
+    "id": "d5b41376-9359-4f11-b9f6-cc6b2aacc73b",
+    "text": "- Types of Decisions: \u2192 Programmed vs Non-Programmed \u2192 Strategic vs Operational \u2192 Individual vs Group - Steps in Decision Making: 1. Identify the Problem 2. Gather Information 3. Identify Alternatives 4. Evaluate Alternatives 5. Select Best Alternative 6. Implement Decision 7. Evaluate & Review 4. Communication \u2b50 (Frequently Asked) - Meaning & Definition - Importance of Communication in Business - Types of Communication: \u2192 Formal vs Informal \u2192 Verbal vs Non-Verbal \u2192 Upward, Downward, Horizontal (based on direction) - Barriers to Communication - Impact on business environment ================================================================ UNIT - IV: ORGANISATION, STAFFING & CONTROL ================================================================ IMPORTANT TOPICS: 1. Organisation \u2b50 (Compulsory in Minor Test) - Meaning & Definition - Characteristics of Organisation - Importance & Objectives of Organisation - Steps in Organisation Process - How organisational structure affects business m",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_Business_Management_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_Business_Management_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 5
+    }
+  },
+  {
+    "id": "d0ad39ca-6866-45c6-adbf-448599e4975c",
+    "text": "sory in Minor Test) - Meaning & Definition - Characteristics of Organisation - Importance & Objectives of Organisation - Steps in Organisation Process - How organisational structure affects business management 2. Organisation Structure \u2b50 - Types: Line, Line & Staff, Functional, Committee - Merits & Demerits of each type 3. Departmentation - Meaning - Basis for Departmentation: \u2192 By Function, Product, Territory, Customer, Process 4. Span of Management - Meaning Only (as per syllabus) - Wide Span vs Narrow Span (basic idea) 5. Centralization vs Decentralization \u2b50 (Frequently Asked) - Definitions - Key Differences: \u2192 Authority, Decision-making, Control, Flexibility - Merits & Demerits of each - When to use Centralization vs Decentralization 6. Staffing \u2b50 (Frequently Asked) - Meaning & Definition - Functions of Staffing: \u2192 Manpower Planning, Recruitment, Selection, Training, Performance Appraisal, Promotion - Selection Procedure Steps: 1. Application Screening 2. Preliminary Interview 3. W",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_Business_Management_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_Business_Management_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 6
+    }
+  },
+  {
+    "id": "9128cc3d-9c55-4f06-9d46-91a15b3896d2",
+    "text": "ion - Functions of Staffing: \u2192 Manpower Planning, Recruitment, Selection, Training, Performance Appraisal, Promotion - Selection Procedure Steps: 1. Application Screening 2. Preliminary Interview 3. Written Test 4. Selection Interview 5. Medical Examination 6. Reference Check 7. Job Offer - Instruments used in Selection: \u2192 Application Forms, Tests (Aptitude, Intelligence, Personality), Interviews, Assessment Centres ================================================================ TOPIC PRIORITY SUMMARY (Based on Exam Pattern Analysis) ================================================================ \u2b50\u2b50\u2b50 HIGH PRIORITY (Asked in both Minor & Major): - Characteristics of a Good Plan & Planning Process - MBO vs MBE (Concept, Process & Differences) - Communication (Types & Importance) - Importance of Organisation & Organisational Structure - Staffing Function & Selection Procedure - Centralization vs Decentralization - Social Responsibility of Management - Business Ethics (Meaning & Importan",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_Business_Management_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_Business_Management_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 7
+    }
+  },
+  {
+    "id": "1a29715b-52a2-4613-b61c-d1e227d69eee",
+    "text": "ce of Organisation & Organisational Structure - Staffing Function & Selection Procedure - Centralization vs Decentralization - Social Responsibility of Management - Business Ethics (Meaning & Importance) - Scientific Management vs Bureaucracy - Forms of Business Ownership (Public, Private, Joint) \u2b50\u2b50 MEDIUM PRIORITY: - Qualities of a Successful Businessman - Public-Private Partnership (PPP) - Fayol's 14 Principles of Management - Decision Making (Steps & Types) - Types of Organisational Structure - Departmentation \u2b50 STANDARD COVERAGE: - Nature & Scope of Business - Emergence of Management Thought - Types of Plans - Span of Management (Meaning only) - NGO (Meaning only) ================================================================ EXAM PATTERN NOTES ================================================================ Minor Test-1 (10 Marks, 1 Hr) [Based on Pattern Analysis]: - Covers Unit I & Unit II (first half of syllabus) - 2 Questions, attempt any 2 parts each (Q.a compulsory) - Q1a (",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_Business_Management_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_Business_Management_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 8
+    }
+  },
+  {
+    "id": "92219897-700a-413e-8b90-1adbd7aceaa9",
+    "text": "========================= Minor Test-1 (10 Marks, 1 Hr) [Based on Pattern Analysis]: - Covers Unit I & Unit II (first half of syllabus) - 2 Questions, attempt any 2 parts each (Q.a compulsory) - Q1a (Compulsory - ~6 marks): Nature, Scope & Objectives of Business OR Qualities of a Successful Businessman with examples - Q1b (~4 marks): Forms of Business Ownership - Public, Private, Joint - Q1c (~4 marks): Public-Private Partnership (PPP) model - Q2a (Compulsory - ~6 marks): Principles of Management (Fayol's 14 Principles) OR Characteristics of Management with emergence of management thought - Q2b (~4 marks): Scientific Management vs Bureaucracy (Taylor vs Weber) - Q2c (~4 marks): Social Responsibility of Management & Business Ethics - Tip: Unit I & II theory questions \u2014 always support with examples Minor Test-2 (10 Marks, 1 Hr): - 2 Questions, attempt any 2 parts each (Q.a compulsory) - Q1a (Compulsory): Characteristics of Good Planning [6 marks] - Q1b: MBO & MBE Process [4 marks] - Q1c:",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_Business_Management_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_Business_Management_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 9
+    }
+  },
+  {
+    "id": "f749c363-7728-41d3-9e40-d66f01ff6585",
+    "text": "xamples Minor Test-2 (10 Marks, 1 Hr): - 2 Questions, attempt any 2 parts each (Q.a compulsory) - Q1a (Compulsory): Characteristics of Good Planning [6 marks] - Q1b: MBO & MBE Process [4 marks] - Q1c: Communication - Importance & Types [4 marks] - Q2a (Compulsory): Importance of Organisation & Structure [6 marks] - Q2b: Staffing Function [4 marks] - Q2c: Span of Management + Centralisation vs Decentralisation [4 marks] Major Exam (50 Marks, 2 Hrs): - Q1: Any 4 of 6 parts (5 marks each) = All Units - Q2: Any 3 of 4 parts (5 marks each) = Unit I & II - Q3: Any 3 of 4 parts (5 marks each) = Unit III & IV - Tip: Always relate answers to engineering/business environment as questions frequently ask \"how does X affect engineering setting\" ================================================================ QUICK REVISION COMPARISONS ================================================================ Scientific Management vs Bureaucracy: - Scientific Management (Taylor): Focus on productivity, time &",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_Business_Management_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_Business_Management_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 10
+    }
+  },
+  {
+    "id": "1832b01c-adfe-4458-a80d-99362a74f32e",
+    "text": "====== QUICK REVISION COMPARISONS ================================================================ Scientific Management vs Bureaucracy: - Scientific Management (Taylor): Focus on productivity, time & motion study, piece-rate wages, shop floor level - Bureaucracy (Weber): Focus on structure, rules, hierarchy, impersonal relationships, organisation-wide MBO vs MBE: - MBO: Proactive, all managers involved, goal-setting focus - MBE: Reactive, top management focus, exception-based control Centralization vs Decentralization: - Centralization: Authority at top, uniform policy, slow decisions, suitable for small firms - Decentralization: Authority distributed, faster decisions, employee empowerment, suitable for large firms Formal vs Informal Communication: - Formal: Official channels, documented, slower - Informal: Grapevine, faster, not documented ================================================================ END OF DOCUMENT ================================================================",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_Business_Management_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_Business_Management_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 11
+    }
+  },
+  {
+    "id": "7b6442e2-139a-48b6-87c8-b76e51f6a38a",
+    "text": "B. Tech. (2 Credit Subjects) Year: 3rd Semester: 6th BHM-354 - Business Management Number of Credits: 2 UNIT - I Meaning and Definition, Need for business, Nature of Business, Scope, Objectives, Qualities of a Successful Businessman. Forms of Business Ownership, Public, Private, and Joint Sector Undertaking, Public-Private Partnership, NGO - only meaning. B. Tech. (2 Credit Subjects) Year: 3rd Semester: 6th BHM-354 - Business Management Number of Credits: 2 UNIT - II Meaning, Emergence of Management Thought, Characteristics of Management, Bureaucracy, Scientific Management, Administrative Theories of Management, Principles of Management, Social Responsibility of Management, and Business Ethics. B. Tech. (2 Credit Subjects) Year: 3rd Semester: 6th BHM-354 - Business Management Number of Credits: 2 UNIT - III Meaning & Definition, Characteristics of a Good Plan, Planning Process, Types of Plans, MBO & MBE, Decision making: Types of Decisions, Steps involved in Decision Making, Communicat",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_business_managment_Syllabus.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_business_managment_Syllabus.pdf",
+      "content_type": "syllabus",
+      "priority": 3,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "a7fa756b-48c7-485d-8b54-55d6638cadf8",
+    "text": "dits: 2 UNIT - III Meaning & Definition, Characteristics of a Good Plan, Planning Process, Types of Plans, MBO & MBE, Decision making: Types of Decisions, Steps involved in Decision Making, Communication, Importance of Communication and Types of Communication. B. Tech. (2 Credit Subjects) Year: 3rd Semester: 6th BHM-354 - Business Management Number of Credits: 2 UNIT - IV Meaning, characteristics, the importance of organization, steps in organization, organization structure, departmentation - meaning and basis for departmentation. The span of management - Meaning Only, Centralization vs. Decentralization, Definition, Staffing - Meaning, Functions, Selection Procedure and Instruments used in the selection.",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_business_managment_Syllabus.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_business_managment_Syllabus.pdf",
+      "content_type": "syllabus",
+      "priority": 3,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "2ea95d45-9e4c-4a32-84eb-2cda810f8af3",
+    "text": "B. Tech. (2 Credit Subjects) Year: 3rd Semester: 6th Major Examination: 2024-25 Business Management (CS, IT/CA, ECE) Time: 2 Hrs. Max Marks: 50 Note: Attempt ALL questions. Q1. Attempt any FOUR parts of the following (All parts carry 5 Marks each) a) Define the nature and scope of business management. How does the business management capability influence engineering setting? b) What are the qualities of a successful businessman? How can start-ups affect positively the engineering environment? c) Discuss the social responsibility of management and business ethics. d) Explain the characteristics of a good plan, and the planning process. Do you think that the planning process is important for business setting? e) Discuss the concept of communication, and types of communication. How does the communication skills affect the business environment? f) What are the importance and objective of an organization? How do these objectives relate to the overall goals of business management? Q2. Attemp",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_PYQ_major_business.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_PYQ_major_business.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "bb3d1b12-e223-4fa7-ab26-51b414bd3816",
+    "text": "ommunication skills affect the business environment? f) What are the importance and objective of an organization? How do these objectives relate to the overall goals of business management? Q2. Attempt any THREE parts of the following (All parts carry 5 Marks each) a) Explain the form of business ownership: public, private and joint-stock undertakings. b) Write short and specific points on the Public Private Partnership (PPP) model. c) Explain the concept of scientific management. What is the difference between scientific management and bureaucracy management? d) Write short and specific points on business ethics. Explain why business ethics is important for business management. Q3. Attempt any THREE parts of the following (All parts carry 5 Marks each) a) Explain the concept of MBO and MBE. What are the key differences between MBO and MBE? b) Define the concept of decision making, and write a specific point on the steps involved in decision making. c) Define the meaning and importance",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_PYQ_major_business.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_PYQ_major_business.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "3e2ea889-1907-4032-bb61-e651ffd93ca3",
+    "text": "E. What are the key differences between MBO and MBE? b) Define the concept of decision making, and write a specific point on the steps involved in decision making. c) Define the meaning and importance of organization, and how does the organizational structure affect the business management? d) Write short and specific points on centralization vs. decentralization.",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BHM-354_PYQ_major_business.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\business_managment_BHM_354\\BHM-354_PYQ_major_business.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Business Managment",
+      "subject_code": "BHM-354",
+      "subject_slug": "business-managment",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "bfc2d71f-f9c2-4ff2-a169-65b805240885",
+    "text": "Roll No. BCS - 353 B. Tech. (CSE) Year: III, Semester: VI Minor Test-2 (Examination): 2024-2025 Subject Name: Parallel and Distributed Programming Time: 1 Hr Max Marks: 10 Note: Attempt ALL questions. Q1. Attempt any Two parts of the following. Q. 1(a) is compulsory. Mark s CO BL PO PI Code a) Define and explain the concept of centralized deadlock detection in distributed systems. What is the phantom deadlock problem? How can it be resolved? 3 CO3 L2 1,2 1.4.1 b) Compare and contrast Path Pushing and Edge Chasing Algorithms used for deadlock detection in distributed systems. Discuss their message complexity, detection time, memory requirements, and reliability. 2 CO4 L4 1,2 1.4.1 c) In a system with n nodes, where up to f nodes can be Byzantine faulty, prove that achieving Byzantine Agreement is possible if and only if n\u22653f+1. Use a contradiction-based proof or construct a minimal example for n=3f to show why agreement fails. 2 CO3 L3 1,2 1.4.1 Q2. Attempt any Two parts of the followin",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_M2_Parallel_Distributed_minor2.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_M2_Parallel_Distributed_minor2.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "071d0500-f480-41cf-9588-5298ed381b20",
+    "text": "ent is possible if and only if n\u22653f+1. Use a contradiction-based proof or construct a minimal example for n=3f to show why agreement fails. 2 CO3 L3 1,2 1.4.1 Q2. Attempt any Two parts of the following. Q. 2(a) is compulsory. Mark s CO BL PO PI Code a) Discuss the architecture and design principles of Distributed File Systems (DFS) with Network File Systems (NFS), highlighting its protocol structure, mounting mechanism, and caching strategies. How does NFS ensure transparency and consistency? 3 CO3 L2 1,2 1.4.1 b) Explain the working of the Balanced Sliding Window Protocol in reliable data communication. How are acknowledgments used to manage data transmission? 2 CO4 L2 1,2 1.4.1 c) What is Remote Method Invocation in the context of CORBA? How is it different from Java RMI? 2 CO3 L2 1,2 1.4.1 BL \u2013 Bloom's Taxonomy Levels (1- Remembering, 2- Understanding, 3 \u2013 Applying, 4 \u2013 Analysing, 5 \u2013 Evaluating, 6 - Creating) CO \u2013 Course Outcomes PO \u2013 Program Outcomes PI Code \u2013 Performance Indicato",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_M2_Parallel_Distributed_minor2.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_M2_Parallel_Distributed_minor2.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "2255ad4b-c274-4bb1-a7e9-3c1ccab4a5e6",
+    "text": "4.1 BL \u2013 Bloom's Taxonomy Levels (1- Remembering, 2- Understanding, 3 \u2013 Applying, 4 \u2013 Analysing, 5 \u2013 Evaluating, 6 - Creating) CO \u2013 Course Outcomes PO \u2013 Program Outcomes PI Code \u2013 Performance Indicator Code",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_M2_Parallel_Distributed_minor2.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_M2_Parallel_Distributed_minor2.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "88a6e3bd-fc51-4b7d-89b8-baa4dbe07ec0",
+    "text": "PARALLEL AND DISTRIBUTED PROGRAMMING B. Tech. (CSE) - Year III, Semester VI Major Examination: 2024-2025 Time: 3 Hours Total Marks: 50 Instructions: \u007f Attempt ALL questions \u007f Q1: 2 marks each (Attempt any 5 parts) \u007f Q2-Q5: 5 marks each (Attempt any 2 parts) Previous Year Questions (PYQs) Subject Code: BCS-353 Q1. Attempt any Five parts of the following: (All Units) Total Marks: 10 (2 marks each) a) Explain various parallel computer models and classification schemes. b) What are the key challenges in achieving mutual exclusion in a distributed system? c) Define deadlock in a distributed system. What are the four necessary conditions for deadlock? d) Explain the Chandy-Misra-Hass algorithm for distributed deadlock detection. e) In a system with 5 processes (P1, P2, P3, P4, P5) with wait-for relationships: P1\u2192P2, P2\u2192P3, P3\u2192P4, P4\u2192P5, P5\u2192P1. Draw the Wait-for Graph (WFG) and determine if a deadlock exists. f) What are routing algorithms? Compare destination-based routing and source-based r",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel-Distributed-Programming_Embeddable-major.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel-Distributed-Programming_Embeddable-major.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "b916113f-d22a-4fda-bdf9-ca2b5713d464",
+    "text": "relationships: P1\u2192P2, P2\u2192P3, P3\u2192P4, P4\u2192P5, P5\u2192P1. Draw the Wait-for Graph (WFG) and determine if a deadlock exists. f) What are routing algorithms? Compare destination-based routing and source-based routing. Q2. Attempt any Two parts of the following: (Unit-I) Total Marks: 10 (5 marks per part) a) (i) Derive the formula to calculate speedup (S) and efficiency (E) in a parallel system. Given a task that takes 100 seconds on a single processor and 30 seconds on 4 processors, calculate the speedup and efficiency. [3 marks] (ii) List and briefly explain any four key properties of parallel computing algorithms. [2 marks] b) (i) Explain the Ricart-Agrawala algorithm and Suzuki-Kasami's algorithm with message complexity. [3 marks] (ii) Discuss various token-based and non-token-based distributed mutual exclusion algorithms in detail with diagrams and performance analysis. [2 marks] c) Define distributed mutual exclusion. Explain the requirements and classification of distributed mutual exclusi",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel-Distributed-Programming_Embeddable-major.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel-Distributed-Programming_Embeddable-major.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "9b8f0d5d-7cb5-410e-b833-6abb73adef00",
+    "text": "utual exclusion algorithms in detail with diagrams and performance analysis. [2 marks] c) Define distributed mutual exclusion. Explain the requirements and classification of distributed mutual exclusion algorithms with examples. [5 marks] Q3. Attempt any Two parts of the following: (Unit-II) Total Marks: 10 (5 marks per part) a) (i) Describe the working of Edge Chasing and Path Pushing algorithms for distributed deadlock detection. How do they detect cycles in a wait-for graph in a distributed environment? [3 marks] (ii) Given a distributed system with 5 nodes, simulate a consensus algorithm where all non-faulty processes must agree on a single value. Show how failure of one node affects the outcome and agreement. [2 marks] b) (i) What is the Byzantine Agreement Problem? Explain the problem, its classification, and solutions with an example. [3 marks] (ii) Explain Lamport's Logical Clock and Vector Clock mechanisms. Compare their use in maintaining consistency and ordering of events in",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel-Distributed-Programming_Embeddable-major.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel-Distributed-Programming_Embeddable-major.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "f31a2e7b-f9b1-4c59-89d3-3d62b9a4d7cf",
+    "text": "m, its classification, and solutions with an example. [3 marks] (ii) Explain Lamport's Logical Clock and Vector Clock mechanisms. Compare their use in maintaining consistency and ordering of events in a distributed system. [2 marks] c) (i) What are the key challenges in designing Distributed Systems? Explain the limitations of distributed systems with communication delays, partial failures, and absence of global state. [3 marks] (ii) Explain the structure of a Distributed System with proper architectural overview. [2 marks] Q4. Attempt any Two parts of the following: (Unit-III) Total Marks: 10 (5 marks per part) a) (i) Explain the design and architecture of CORBA. How does CORBA RMI enable communication in distributed systems? [3 marks] (ii) Compare and contrast NFS and AFS. What are the key differences in their design philosophies and performance in distributed systems? [2 marks] b) (i) What is the Election Algorithm? Discuss the Bully Algorithm or Ring Algorithm in detail and explain",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel-Distributed-Programming_Embeddable-major.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel-Distributed-Programming_Embeddable-major.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 4
+    }
+  },
+  {
+    "id": "8842aff8-4e47-4899-80e4-4546ab8d16fd",
+    "text": "ey differences in their design philosophies and performance in distributed systems? [2 marks] b) (i) What is the Election Algorithm? Discuss the Bully Algorithm or Ring Algorithm in detail and explain how a leader is selected in a distributed system. [3 marks] (ii) Explain the role of clock synchronization in distributed systems and its importance. [2 marks] c) (i) Define adversarial search and explain the basic principles of distributed search algorithms. [2 marks] (ii) Differentiate between centralized and decentralized architectures in distributed systems with examples. [3 marks] Q5. Attempt any Two parts of the following: (Unit-IV) Total Marks: 10 (5 marks per part) a) (i) You are given a distributed system with process dependencies and communication patterns. Build a process graph and analyze the communication complexity. [2 marks] (ii) Using message-passing semantics, predict the message delivery order and identify any potential race conditions. [2 marks] (iii) Calculate the logi",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel-Distributed-Programming_Embeddable-major.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel-Distributed-Programming_Embeddable-major.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 5
+    }
+  },
+  {
+    "id": "fa52c20b-5e52-4d51-956f-f937fdd17079",
+    "text": "analyze the communication complexity. [2 marks] (ii) Using message-passing semantics, predict the message delivery order and identify any potential race conditions. [2 marks] (iii) Calculate the logical clock timestamps for a sequence of distributed events. [1 mark] b) (i) What is a Bayesian Belief Network (BBN)? Explain its components and how it represents probabilistic relationships in distributed systems. [2 marks] (ii) Discuss the role of probabilistic models in handling uncertainty in distributed systems. [3 marks] c) (i) Analyze the impact of network partitioning on distributed consensus algorithms. [2 marks] (ii) Compare and contrast eventual consistency and strong consistency models with real-world examples. [3 marks]",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel-Distributed-Programming_Embeddable-major.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel-Distributed-Programming_Embeddable-major.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 6
+    }
+  },
+  {
+    "id": "632a977c-b960-4cc0-823f-3eee64b1686d",
+    "text": "================================================================ SUBJECT: PARALLEL AND DISTRIBUTED PROGRAMMING SUBJECT CODE: BCS-353 BRANCH: B.Tech. (CSE) | Year: III | Semester: VI Credits: 4 ================================================================ ================================================================ UNIT - I: PARALLEL COMPUTING & THEORETICAL FOUNDATIONS ================================================================ IMPORTANT TOPICS: 1. Parallel Computer Models - Theoretical models (PRAM, BSP, etc.) - Parallel Architectural Classification Schemes - Multiprocessor System & Interconnection Networks 2. Speedup & Efficiency (Numericals Expected) - Formula: Speedup (S) = T_serial / T_parallel - Formula: Efficiency (E) = S / Number of Processors - Example: 100 sec on 1 processor, 30 sec on 4 processors \u2192 S = 100/30 \u2248 3.33, E = 3.33/4 \u2248 0.83 (83%) 3. Key Properties of Parallel Computing Algorithms - Scalability, Portability, Locality, Modularity 4. Theoretical Foundatio",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "3747bd8b-e14e-4201-a17a-62e88cb772e6",
+    "text": "cessor, 30 sec on 4 processors \u2192 S = 100/30 \u2248 3.33, E = 3.33/4 \u2248 0.83 (83%) 3. Key Properties of Parallel Computing Algorithms - Scalability, Portability, Locality, Modularity 4. Theoretical Foundations for Distributed Systems - Limitations of Distributed Systems - Absence of Global Clock - Shared Memory concepts 5. Logical Clocks \u2b50 (Frequently Asked) - Lamport's Logical Clock - Vector Logical Clocks - Comparison between Lamport's and Vector Clocks - Causal Ordering of Messages 6. Global State & Termination Detection - Chandy-Lamport Global Snapshot Algorithm - Termination Detection algorithms ================================================================ UNIT - II: DISTRIBUTED MUTUAL EXCLUSION ================================================================ IMPORTANT TOPICS: 1. Distributed Mutual Exclusion - Overview \u2b50 - Definition & Requirements - Classification of DME Algorithms - Performance Metrics (message complexity, synchronization delay, response time) 2. Non-Token Based Alg",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "712ea20c-25b4-48d5-aee9-b5fd2100e8bf",
+    "text": "ted Mutual Exclusion - Overview \u2b50 - Definition & Requirements - Classification of DME Algorithms - Performance Metrics (message complexity, synchronization delay, response time) 2. Non-Token Based Algorithms \u2b50 - Ricart-Agrawala Algorithm \u2192 Message Complexity: 2(N-1) messages per CS entry - Lamport's Algorithm 3. Token Based Algorithms \u2b50 - Suzuki-Kasami Algorithm \u2192 Broadcast-based token passing - Raymond's Tree-Based Algorithm 4. Performance Comparison Table - Algorithm | Messages per CS | Delay | Fault Tolerance ================================================================ UNIT - III: DISTRIBUTED DEADLOCK DETECTION & AGREEMENT PROTOCOLS ================================================================ IMPORTANT TOPICS: 1. Deadlock Basics \u2b50 - System Model - Four Necessary Conditions: Mutual Exclusion, Hold & Wait, No Preemption, Circular Wait - Resource Deadlock vs Communication Deadlock - Deadlock Prevention, Avoidance, Detection & Resolution 2. Wait-for Graph (WFG) \u2b50 (Numericals Exp",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "d4aee544-9319-4f28-8649-6c7348f6fc1b",
+    "text": "al Exclusion, Hold & Wait, No Preemption, Circular Wait - Resource Deadlock vs Communication Deadlock - Deadlock Prevention, Avoidance, Detection & Resolution 2. Wait-for Graph (WFG) \u2b50 (Numericals Expected) - Drawing WFG from process dependencies - Detecting cycles = Deadlock exists - Example: P1\u2192P2\u2192P3\u2192P4\u2192P5\u2192P1 (Deadlock cycle!) 3. Centralized Deadlock Detection \u2b50 - Concept and Working - Phantom Deadlock Problem & Resolution - Coordinator-based approach 4. Distributed Deadlock Detection Algorithms \u2b50 - Path Pushing Algorithm \u2192 Sends entire local WFG to neighbors \u2192 Higher memory requirement, detects resource deadlock - Edge Chasing Algorithm (Probe-based) \u2192 Sends small probe messages along edges \u2192 Used for communication deadlocks (Chandy-Misra-Haas) - Comparison: Message complexity, Detection time, Memory, Reliability 5. Chandy-Misra-Haas Algorithm \u2b50 (Frequently Asked) - For resource model and communication model - Probe message: (initiator, sender, receiver) 6. Agreement Protocols \u2b50 - B",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 4
+    }
+  },
+  {
+    "id": "a2558604-dd81-4479-a53d-0c9d6402f86a",
+    "text": "n time, Memory, Reliability 5. Chandy-Misra-Haas Algorithm \u2b50 (Frequently Asked) - For resource model and communication model - Probe message: (initiator, sender, receiver) 6. Agreement Protocols \u2b50 - Byzantine Agreement Problem \u2192 Condition: n \u2265 3f + 1 (n = total nodes, f = faulty nodes) \u2192 Proof by contradiction for n = 3f (agreement fails) - Consensus Problem - Interactive Consistency Problem - Solutions to Byzantine Agreement - Applications of Agreement Protocols ================================================================ UNIT - IV: DISTRIBUTED FILE SYSTEMS, ALGORITHMS & CORBA ================================================================ IMPORTANT TOPICS: 1. Distributed File Systems (DFS) \u2b50 - File Service Architecture - Design Principles of DFS 2. Network File System (NFS) \u2b50 (Frequently Asked) - Protocol Structure (UDP/TCP based, RPC) - Mounting Mechanism (Virtual File System layer) - Caching Strategies (client-side & server-side) - Transparency & Consistency in NFS - Stateless",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 5
+    }
+  },
+  {
+    "id": "ea02b08a-82f9-4cf2-88b2-86d3b674c5ce",
+    "text": "ently Asked) - Protocol Structure (UDP/TCP based, RPC) - Mounting Mechanism (Virtual File System layer) - Caching Strategies (client-side & server-side) - Transparency & Consistency in NFS - Stateless Server Design 3. Andrew File System (AFS) - Design Philosophy (callback-based consistency) - Comparison with NFS: \u2192 NFS: stateless, kernel-integrated, simple \u2192 AFS: stateful, scalable, better for WAN 4. Distributed Algorithms - Communication Protocols - Balanced Sliding Window Protocol \u2b50 \u2192 Window-based flow control \u2192 Role of Acknowledgments (ACKs) - Routing Algorithms \u2192 Destination-Based Routing vs Source-Based Routing - Deadlock-Free Packet Switching - Wave & Traversal Algorithms 5. Election Algorithms \u2b50 - Bully Algorithm \u2192 Highest ID node becomes leader \u2192 Election, Coordinator, OK messages - Ring Algorithm \u2192 Token-based election in logical ring 6. CORBA Case Study \u2b50 - CORBA Architecture (ORB, IDL, Stubs, Skeletons) - CORBA RMI - how it enables distributed communication - CORBA Services",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 6
+    }
+  },
+  {
+    "id": "10795e71-1401-4549-9456-e71aa8c4d121",
+    "text": "- Ring Algorithm \u2192 Token-based election in logical ring 6. CORBA Case Study \u2b50 - CORBA Architecture (ORB, IDL, Stubs, Skeletons) - CORBA RMI - how it enables distributed communication - CORBA Services - CORBA RMI vs Java RMI: \u2192 CORBA: language-independent, uses IDL \u2192 Java RMI: Java-only, tighter integration ================================================================ TOPIC PRIORITY SUMMARY (Based on Exam Pattern Analysis) ================================================================ \u2b50\u2b50\u2b50 HIGH PRIORITY (Asked in both Minor & Major): - Lamport's & Vector Logical Clocks - Ricart-Agrawala & Suzuki-Kasami Algorithms - Centralized Deadlock Detection + Phantom Deadlock - Edge Chasing vs Path Pushing Algorithms - Byzantine Agreement Problem (n \u2265 3f+1 proof) - NFS Architecture, Mounting & Caching - CORBA RMI vs Java RMI - Bully / Ring Election Algorithm - Balanced Sliding Window Protocol - Wait-for Graph (Numerical) \u2b50\u2b50 MEDIUM PRIORITY: - Speedup & Efficiency Numericals - Chandy-Misra-Haas",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 7
+    }
+  },
+  {
+    "id": "07dbcaf7-77df-458d-ba3d-062a9deb28f4",
+    "text": "ing - CORBA RMI vs Java RMI - Bully / Ring Election Algorithm - Balanced Sliding Window Protocol - Wait-for Graph (Numerical) \u2b50\u2b50 MEDIUM PRIORITY: - Speedup & Efficiency Numericals - Chandy-Misra-Haas Algorithm - Distributed System Limitations - Global State / Chandy-Lamport Snapshot - AFS vs NFS Comparison - Routing Algorithms \u2b50 STANDARD COVERAGE: - Parallel Architecture Classification - Deadlock Prevention & Avoidance - Consensus & Interactive Consistency - Wave & Traversal Algorithms - CORBA Services ================================================================ EXAM PATTERN NOTES ================================================================ Minor Test-1 (10 Marks, 1 Hr) [Based on Pattern Analysis]: - Covers Unit I & Unit II (first half of syllabus) - 2 Questions, attempt any 2 parts each (Q.a compulsory) - Q1a (Compulsory - ~3 marks): Parallel Computer Models & Architectural Classification Schemes OR Speedup & Efficiency Numerical (S = T_serial/T_parallel, E = S/P) - Q1b (~2 ma",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 8
+    }
+  },
+  {
+    "id": "a2c377d7-e5c0-4233-856e-9b3884d4e29f",
+    "text": "s each (Q.a compulsory) - Q1a (Compulsory - ~3 marks): Parallel Computer Models & Architectural Classification Schemes OR Speedup & Efficiency Numerical (S = T_serial/T_parallel, E = S/P) - Q1b (~2 marks): Lamport's Logical Clock OR Vector Clock \u2192 Comparison between both + Causal Ordering of Messages - Q1c (~2 marks): Limitations of Distributed Systems + Absence of Global Clock / Shared Memory concepts - Q2a (Compulsory - ~3 marks): Distributed Mutual Exclusion \u2192 Definition, Requirements & Classification \u2192 Ricart-Agrawala Algorithm with message complexity - Q2b (~2 marks): Token-Based Algorithms \u2192 Suzuki-Kasami Algorithm - Q2c (~2 marks): Performance Metrics for DME Algorithms \u2192 Message complexity, Synchronization delay, Response time - Tip: Unit I often has numericals (Speedup/Efficiency); Unit II theory \u2014 always mention message complexity of algorithms Minor Test-2 (10 Marks, 1 Hr) [Covers Unit III & IV]: - 2 Questions, attempt any 2 parts each (Q.a compulsory) - Q1a (Compulsory - ~3",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 9
+    }
+  },
+  {
+    "id": "f2401c48-ea41-4bb1-a9f2-e8d830c5b76c",
+    "text": "; Unit II theory \u2014 always mention message complexity of algorithms Minor Test-2 (10 Marks, 1 Hr) [Covers Unit III & IV]: - 2 Questions, attempt any 2 parts each (Q.a compulsory) - Q1a (Compulsory - ~3 marks): Centralized Deadlock Detection \u2192 How coordinator collects WFG from all sites \u2192 Phantom Deadlock Problem: false deadlock due to message delays \u2014 Resolution: re-verify before declaring \u2192 Draw the centralized deadlock detection diagram - Q1b (~2 marks): Path Pushing vs Edge Chasing Algorithms \u2192 Path Pushing: sends entire local WFG to neighbours, higher memory, detects resource deadlocks \u2192 Edge Chasing: sends small probe messages along edges, low memory, detects communication deadlocks (CHM algo) \u2192 Compare: message complexity, detection time, memory requirements, reliability - Q1c (~2 marks): Byzantine Agreement Problem \u2192 Condition: n \u2265 3f+1 (n = nodes, f = faulty nodes) \u2192 Show why n = 3f fails with contradiction/example \u2192 Consensus vs Byzantine Agreement vs Interactive Consistency \u2014",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 10
+    }
+  },
+  {
+    "id": "c016e4c0-6b90-4b66-83ee-f5164759995f",
+    "text": "ks): Byzantine Agreement Problem \u2192 Condition: n \u2265 3f+1 (n = nodes, f = faulty nodes) \u2192 Show why n = 3f fails with contradiction/example \u2192 Consensus vs Byzantine Agreement vs Interactive Consistency \u2014 brief difference - Q2a (Compulsory - ~3 marks): Distributed File Systems (DFS) \u2192 NFS Architecture: VFS layer, RPC-based, stateless server \u2192 Protocol Structure: UDP/TCP, NFS protocol stack \u2192 Mounting Mechanism: mount protocol, remote mount \u2192 Caching: client-side (attribute + data), server-side \u2192 How NFS ensures transparency & consistency - Q2b (~2 marks): Balanced Sliding Window Protocol \u2192 Window-based flow control mechanism \u2192 Role of ACKs: cumulative acknowledgment, retransmission on timeout, window sliding on ACK \u2192 Sender window size & receiver buffer management - Q2c (~2 marks): CORBA RMI vs Java RMI \u2192 CORBA: language-independent, uses IDL (Interface Definition Language), platform-neutral ORB \u2192 Java RMI: Java-only, uses Java interfaces, tighter JVM integration, simpler setup \u2192 CORBA Serv",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 11
+    }
+  },
+  {
+    "id": "69f429aa-981f-4a8a-be7b-dd5be7635f9e",
+    "text": "Java RMI \u2192 CORBA: language-independent, uses IDL (Interface Definition Language), platform-neutral ORB \u2192 Java RMI: Java-only, uses Java interfaces, tighter JVM integration, simpler setup \u2192 CORBA Services overview - Tip: Always draw diagrams for NFS architecture and Deadlock detection; WFG cycle detection is likely as a short numerical \u2014 practise drawing wait-for graphs Major Exam (50 Marks, 3 Hrs): - Q1: Any 5 of 6 short parts (2 marks each) = All Units \u2192 Likely topics: Parallel models, Mutual exclusion challenges, Deadlock conditions, Chandy-Misra-Haas, WFG cycle detection, Routing algorithms \u2192 Each answer: 4-6 lines + diagram if applicable \u2192 Tip: Attempt all 6 and strike out weakest one - Q2: Any 2 of 3 parts (5 marks each) = Unit I \u2192 Part (i): Speedup & Efficiency Numerical [3 marks] Formula: S = T_serial / T_parallel Formula: E = S / P \u00d7 100% Always show formula \u2192 substitution \u2192 final answer \u2192 Part (ii): Properties of Parallel Algorithms [2 marks] Scalability, Portability, Localit",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 12
+    }
+  },
+  {
+    "id": "72b2d400-eb30-4b7d-9ed0-aa6723f3c55c",
+    "text": "ormula: S = T_serial / T_parallel Formula: E = S / P \u00d7 100% Always show formula \u2192 substitution \u2192 final answer \u2192 Part (ii): Properties of Parallel Algorithms [2 marks] Scalability, Portability, Locality, Modularity \u2192 Other likely questions: Lamport's & Vector Clocks with event ordering example, Global State / Chandy-Lamport Snapshot Algorithm - Q3: Any 2 of 3 parts (5 marks each) = Unit II \u2192 Part (i): Ricart-Agrawala + Suzuki-Kasami [3 marks] Ricart-Agrawala: REQUEST \u2192 REPLY \u2192 CS \u2192 RELEASE Message complexity: 2(N-1) per CS entry Suzuki-Kasami: broadcast-based token passing \u2192 Part (ii): Token vs Non-Token algorithms [2 marks] Performance analysis with diagrams \u2192 Other likely: Classification of DME + requirements, Performance metrics comparison table - Q4: Any 2 of 3 parts (5 marks each) = Unit III \u2192 Part (i): Edge Chasing + Path Pushing [3 marks] Draw WFG, explain probe/path message flow, show how cycle detection works in distributed env \u2192 Part (ii): Consensus algorithm simulation [2 mar",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 13
+    }
+  },
+  {
+    "id": "9ec48f59-50f7-4181-9b06-021c178c7fb8",
+    "text": "it III \u2192 Part (i): Edge Chasing + Path Pushing [3 marks] Draw WFG, explain probe/path message flow, show how cycle detection works in distributed env \u2192 Part (ii): Consensus algorithm simulation [2 marks] Show effect of 1 faulty node on agreement \u2192 Other likely: Byzantine Agreement proof (n\u22653f+1), Deadlock prevention vs avoidance vs detection - Q5: Any 2 of 3 parts (5 marks each) = Unit IV \u2192 Part (i): CORBA Architecture + RMI [3 marks] Draw: Client \u2192 Stub \u2192 ORB \u2192 Skeleton \u2192 Server Explain IDL, Object Adapter, CORBA Services \u2192 Part (ii): NFS vs AFS Comparison [2 marks] NFS: stateless, kernel-integrated, RPC-based AFS: stateful, callback consistency, scalable WAN \u2192 Other likely: Election Algorithm (Bully/Ring) with step-by-step leader selection, Routing algorithms (Destination-based vs Source-based) - General Major Exam Tips: \u2192 Always draw diagrams: WFG, NFS stack, CORBA arch, Ring/Bully election steps \u2192 For numericals: write formula first, then substitute \u2192 For algorithms: write steps +",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 14
+    }
+  },
+  {
+    "id": "06289672-42f4-41c8-b748-ae9eed5af7f9",
+    "text": "-based) - General Major Exam Tips: \u2192 Always draw diagrams: WFG, NFS stack, CORBA arch, Ring/Bully election steps \u2192 For numericals: write formula first, then substitute \u2192 For algorithms: write steps + message complexity \u2192 Attempt Q1 last after completing longer questions \u2192 Each 5-mark answer: ~1 page with diagram ================================================================ END OF DOCUMENT ================================================================",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 15
+    }
+  },
+  {
+    "id": "955bbfb3-9d02-4067-919e-bfc787bc740a",
+    "text": "B. Tech. Year: 3rd Semester: 6th BCS-353 - Parallel and Distributed Programming Number of Credits: 4 UNIT - I Parallel Computing, Parallel Computer Model, Parallel Architectural Classification Schemes, Multiprocessor System and Interconnection Networks. Theoretical Foundation for Distributed System: Limitation of Distributed System, Absence of Global Clock, Shared Memory, Logical Clocks, Lamport's & Vectors Logical Clocks, Causal Ordering of Messages, Global State, Termination Detection. B. Tech. Year: 3rd Semester: 6th BCS-353 - Parallel and Distributed Programming Number of Credits: 4 UNIT - II Distributed Mutual Exclusion: Classification of Distributed Mutual Exclusion, Requirement of Mutual Exclusion Theorem, Token Based and Non-Token Based Algorithms, Performance Metric for Distributed Mutual Exclusion Algorithms. B. Tech. Year: 3rd Semester: 6th BCS-353 - Parallel and Distributed Programming Number of Credits: 4 UNIT - III Distributed Deadlock Detection: System Model, Resource vs",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Syllabus.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Syllabus.pdf",
+      "content_type": "syllabus",
+      "priority": 3,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "992768e1-f020-455c-9eb1-3c3f847ebb28",
+    "text": "d Mutual Exclusion Algorithms. B. Tech. Year: 3rd Semester: 6th BCS-353 - Parallel and Distributed Programming Number of Credits: 4 UNIT - III Distributed Deadlock Detection: System Model, Resource vs Communication Deadlocks, Deadlock Prevention, Avoidance, Detection & Resolution, Centralized Dead Lock Detection, Distributed Dead Lock Detection, Path Pushing Algorithms, Edge Chasing Algorithms. Agreement Protocols: Introduction, System Models, Classification of Agreement Problem, Byzantine Agreement Problem, Consensus Problem, Interactive Consistency Problem, Solution to Byzantine Agreement Problem, Application of Agreement Problem. B. Tech. Year: 3rd Semester: 6th BCS-353 - Parallel and Distributed Programming Number of Credits: 4 UNIT - IV Distributed File Systems: File Service Architecture, Sun Network File System, The Andrew File System, Recent Advances. Distributed Algorithms: Introduction to Communication Protocols, Balanced Sliding Window Protocol, Routing Algorithms, Destinatio",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Syllabus.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Syllabus.pdf",
+      "content_type": "syllabus",
+      "priority": 3,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "76d1385f-51de-4fac-a4a5-56455ce0ec84",
+    "text": "ure, Sun Network File System, The Andrew File System, Recent Advances. Distributed Algorithms: Introduction to Communication Protocols, Balanced Sliding Window Protocol, Routing Algorithms, Destination Based Routing, APP Problem, Deadlock Free Packet Switching, Introduction to Wave & Traversal Algorithms, Election Algorithm. CORBA Case Study: CORBA RMI, CORBA Services.",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-353_Parallel_and_Distributed_Programming_Syllabus.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\parallel_and_distributed _programming_BCS_353\\BCS-353_Parallel_and_Distributed_Programming_Syllabus.pdf",
+      "content_type": "syllabus",
+      "priority": 3,
+      "subject": "Parallel And Distributed Programming",
+      "subject_code": "BCS-353",
+      "subject_slug": "parallel-and-distributed-programming",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "5ae4274b-ab82-4101-bbb2-b298d2b150bf",
+    "text": "Semester 6 CSE Subject Overview Branch: Computer Science and Engineering Semester: 6 Subjects: 1. Artificial Intelligence (BCS-351) 2. Business Managment (BHM-354) 3. Parallel And Distributed Programming (BCS-353) 4. Software Engineering (BCS-35) This file provides a direct semester-level reference for the subject list stored in the Semester 6 knowledge base.",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "Semester_6_Subjects.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\semester_overview_CSE_600\\Semester_6_Subjects.txt",
+      "content_type": "notes",
+      "priority": 1,
+      "subject": "Semester Overview",
+      "subject_code": "CSE-600",
+      "subject_slug": "semester-overview",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "a058f6c7-8e86-4fc4-91df-bd303dbb0291",
+    "text": "SOFTWARE ENGINEERING (MINOR-2) B. Tech. (CSE) - Year III, Semester VI Minor-2 Examination: 2024-2025 Time: 1 Hour Total Marks: 20 Instructions: \u007f Attempt ALL questions \u007f Q1(a) and Q2(a) are compulsory \u007f Attempt any 2 parts from remaining questions \u007f Each question carries equal marks Previous Year Questions (PYQs) Subject Code: BCS-352 Q1(a). Cyclomatic Complexity (Compulsory) [5 marks] What is Cyclomatic Complexity? Write all methods which are used to calculate the cyclomatic complexity of a control flow graph. Q1(b). Decision Tables [5 marks] Discuss decision tables and their components. Create a decision table for the following scenario: a bookstore gets a trade discount of 25% for orders more than 6 books; for order from libraries and individuals, 5% allowed on orders of 6-19 copies per book title; 10% on orders for 20-49 copies per book title; 15% on orders for 50 copies or more per book title. Q1(c). Modularity and Coupling [5 marks] With the help of examples, illustrate the conce",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software-Engineering-Minor-2_Embeddable.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software-Engineering-Minor-2_Embeddable.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "c916499a-2314-4fef-a75f-1c41ba711543",
+    "text": "book title; 10% on orders for 20-49 copies per book title; 15% on orders for 50 copies or more per book title. Q1(c). Modularity and Coupling [5 marks] With the help of examples, illustrate the concept of modularity and discuss why \"Low coupling \u2013 High cohesion is better for good software\" along with the concept of functional independence. Q2(a). Test Case Design - Prime Number Program (Compulsory) [5 marks] A program reads an integer number within the range [1,100] and determines whether it is a prime number or not. Design test cases for this program using BVC (Boundary Value Coverage), robust testing, and worst-case testing methods. Q2(b). Black Box vs White Box Testing [5 marks] Discuss the differences between black box and white box testing and explain how these techniques can be used simultaneously to test a system. Q2(c). Short Notes [5 marks] (i) Function Point Analysis Function Point (FP) is a method of measuring software size based on the functionality visible to the user. It",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software-Engineering-Minor-2_Embeddable.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software-Engineering-Minor-2_Embeddable.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "6ed925c9-10c9-447e-bcdd-8e36e6d728da",
+    "text": "simultaneously to test a system. Q2(c). Short Notes [5 marks] (i) Function Point Analysis Function Point (FP) is a method of measuring software size based on the functionality visible to the user. It is used for software estimation, productivity measurement, and quality assessment. Explain the FP approach and its significance in software project management. (ii) COCOMO Model The Constructive Cost Model (COCOMO) is used for software cost estimation. Explain the COCOMO model, its three modes (Organic, Semi-detached, Embedded), and its application in project planning. (iii) Defect, Fault, Failure Explain the concepts of Defect, Fault, and Failure in software testing. Provide examples to illustrate the differences and relationships between these terms.",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software-Engineering-Minor-2_Embeddable.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software-Engineering-Minor-2_Embeddable.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "9bde9ff6-47a8-40ae-bd79-3dd0879deb43",
+    "text": "================================================================ SUBJECT: SOFTWARE ENGINEERING SUBJECT CODE: BCS-352 BRANCH: B.Tech. (CSE) | Year: III | Semester: VI Credits: 4 ================================================================ ================================================================ UNIT - I: SOFTWARE PROCESS & REQUIREMENTS ================================================================ IMPORTANT TOPICS: 1. Software Engineering - Basics \u2b50 - Definition & Significance - Software Engineering Paradigm - Software Process Overview 2. Software Life Cycle Models \u2b50 (Frequently Asked) - Waterfall Model (Pure Waterfall) \u2b50\u2b50 (Compulsory in Minor-1) \u2192 Phases: Requirements \u2192 Design \u2192 Implementation \u2192 Testing \u2192 Deployment \u2192 Maintenance \u2192 Diagram is MUST to draw \u2192 Limitations: No feedback, rigid, late testing - Incremental Model \u2192 Partial builds delivered in increments - Spiral Model \u2192 Risk-driven, iterative, 4 quadrants \u2192 Best for risk handling - Evolutionary Model - Prototypin",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "f79109a7-9e01-401e-b145-ceb32b50ce7c",
+    "text": "edback, rigid, late testing - Incremental Model \u2192 Partial builds delivered in increments - Spiral Model \u2192 Risk-driven, iterative, 4 quadrants \u2192 Best for risk handling - Evolutionary Model - Prototyping Model \u2192 Steps: Identify requirements \u2192 Build prototype \u2192 User evaluates \u2192 Refine \u2192 Final system - Comparison: Waterfall vs Incremental vs Spiral (Risk handling & User involvement) 3. Software Requirements \u2b50 (Frequently Asked) - Functional Requirements: \u2192 What the system should DO \u2192 Example: User login, data retrieval - Non-Functional Requirements: \u2192 How the system should PERFORM \u2192 Example: Performance, Security, Scalability, Reliability, Portability 4. Software Requirements Specification (SRS) \u2b50 - Definition & Purpose - Components of SRS document: \u2192 Introduction, Overall Description, Specific Requirements, External Interface Requirements, System Features, Non-functional Requirements, Appendix 5. Requirement Engineering Process \u2b50 (Frequently Asked) - Steps: 1. Feasibility Study 2. Require",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "dc28635d-0de3-4bd3-93ff-6cbc9e80adeb",
+    "text": "c Requirements, External Interface Requirements, System Features, Non-functional Requirements, Appendix 5. Requirement Engineering Process \u2b50 (Frequently Asked) - Steps: 1. Feasibility Study 2. Requirements Elicitation & Analysis 3. Requirements Specification 4. Requirements Validation 5. Requirements Management - Requirements Elicitation & Analysis: \u2192 Techniques: Interviews, Surveys, Observation, Prototyping, Use Cases 6. Feasibility Studies \u2b50 - Types: \u2192 Technical Feasibility \u2192 Economic Feasibility \u2192 Operational Feasibility \u2192 Schedule Feasibility \u2192 Legal Feasibility 7. Software Prototyping \u2b50 - Prototyping in Software Process - Types: Throwaway, Evolutionary, Incremental - Advantages & Disadvantages 8. Data & Behavioral Models - Functional Modeling - Behavioral Modeling - Structured Analysis - Data Dictionary: Purpose & Components ================================================================ UNIT - II: SOFTWARE DESIGN & METRICS ========================================================",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "3920648d-2363-4151-bdaf-c72a43e604bb",
+    "text": "s - Data Dictionary: Purpose & Components ================================================================ UNIT - II: SOFTWARE DESIGN & METRICS ================================================================ IMPORTANT TOPICS: 1. Software Design - Basics \u2b50 - Basic Concepts of Software Design - Design Process Overview 2. Architectural Design \u2b50 (Frequently Asked) - Definition & Importance - Architectural Design vs Low-Level (Detailed) Design: \u2192 Architectural: High-level structure, components, relationships between modules \u2192 Low-Level: Detailed logic, algorithms, data structures 3. Low Level Design \u2b50 - Modularization \u2b50 (Frequently Asked) \u2192 Breaking system into independent modules \u2192 Benefits: Easier maintenance, reuse, testing - Design Structure Charts - Pseudo Codes - Flow Charts 4. Coupling and Cohesion \u2b50\u2b50 (Compulsory in Minor-2) - Cohesion: Degree to which elements of a module belong together (HIGH cohesion = GOOD) \u2192 Types: Functional, Sequential, Communicational, Procedural, Temporal,",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 4
+    }
+  },
+  {
+    "id": "eb876a27-6951-4b08-b141-f328ba937cf2",
+    "text": "and Cohesion \u2b50\u2b50 (Compulsory in Minor-2) - Cohesion: Degree to which elements of a module belong together (HIGH cohesion = GOOD) \u2192 Types: Functional, Sequential, Communicational, Procedural, Temporal, Logical, Coincidental - Coupling: Degree of dependency between modules (LOW coupling = GOOD) \u2192 Types: Data, Stamp, Control, External, Common, Content coupling - \"Low Coupling \u2013 High Cohesion = Good Software\" - Functional Independence concept 5. Design Strategies \u2b50 - Function Oriented Design - Object Oriented Design - Top-Down Design: \u2192 Start from main module, decompose downward - Bottom-Up Design: \u2192 Start from low-level modules, build upward - Top-Down vs Bottom-Up (Comparison with examples) 6. Software Metrics & Measurements \u2b50 (Frequently Asked) - Definition & Types of Metrics - Size-Oriented Measures 7. Halstead's Software Science \u2b50 (Frequently Asked) - Measures: n1 (distinct operators), n2 (distinct operands), N1 (total operators), N2 (total operands) - Program Vocabulary: n = n1 + n2 -",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 5
+    }
+  },
+  {
+    "id": "657ccbf9-a4ca-4d5e-aec3-f24215efe1c2",
+    "text": "Measures 7. Halstead's Software Science \u2b50 (Frequently Asked) - Measures: n1 (distinct operators), n2 (distinct operands), N1 (total operators), N2 (total operands) - Program Vocabulary: n = n1 + n2 - Program Length: N = N1 + N2 - Volume, Difficulty, Effort formulas - Significance in measuring code complexity 8. Function Point (FP) Based Measures \u2b50 (Frequently Asked) - FP = Count Total \u00d7 [0.65 + 0.01 \u00d7 \u03a3Fi] - Components: External Inputs, External Outputs, External Inquiries, Internal Logical Files, External Interface Files - Use in software size estimation & project management 9. Cyclomatic Complexity \u2b50\u2b50 (Compulsory in Minor-2) - Definition: Measure of logical complexity of a program - Methods to Calculate: \u2192 Method 1: V(G) = E - N + 2P (E = edges, N = nodes, P = connected components) \u2192 Method 2: V(G) = Number of predicate nodes + 1 \u2192 Method 3: V(G) = Number of regions in CFG - Control Flow Graph (CFG) construction - Example with diagram is MUST 10. Decision Tables \u2b50 (Asked in Minor-2)",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 6
+    }
+  },
+  {
+    "id": "6d5518be-8aa0-4ed1-8f7d-f63340d5af4a",
+    "text": "thod 2: V(G) = Number of predicate nodes + 1 \u2192 Method 3: V(G) = Number of regions in CFG - Control Flow Graph (CFG) construction - Example with diagram is MUST 10. Decision Tables \u2b50 (Asked in Minor-2) - Components: Conditions, Actions, Rules - Creating decision tables for scenarios - Example: Bookstore discount scenario ================================================================ UNIT - III: SOFTWARE TESTING ================================================================ IMPORTANT TOPICS: 1. Software Testing - Overview \u2b50 - Taxonomy of Software Testing Levels - Defect, Fault & Failure \u2b50 \u2192 Defect: Flaw in design/code \u2192 Fault: Activated defect causing incorrect state \u2192 Failure: System deviates from expected behavior \u2192 Relationship & Examples 2. Black Box Testing \u2b50\u2b50 (Compulsory in Minor-2) - Tests functionality without knowing internal code - Techniques: \u2192 Equivalence Partitioning \u2192 Boundary Value Analysis (BVA) / BVC \u2192 Decision Table Testing \u2192 State Transition Testing 3. Boundary Val",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 7
+    }
+  },
+  {
+    "id": "cfef175e-2c63-463b-962c-5262e4f79349",
+    "text": ") - Tests functionality without knowing internal code - Techniques: \u2192 Equivalence Partitioning \u2192 Boundary Value Analysis (BVA) / BVC \u2192 Decision Table Testing \u2192 State Transition Testing 3. Boundary Value Analysis \u2b50\u2b50 (Frequently Asked - Numericals) - Testing at boundaries of input domains - BVC (Boundary Value Coverage) - Robust Testing (includes invalid boundary values) - Worst-Case Testing (all combinations of boundary values) - Example: Prime number program [1,100] range 4. White Box / Structural Testing \u2b50 (Frequently Asked) - Tests internal structure/code - Techniques: Statement Coverage, Branch Coverage, Path Coverage, Condition Coverage - Black Box vs White Box Testing (Comparison) - Using both simultaneously 5. Testing Levels \u2b50 (Frequently Asked) - Unit Testing: Individual modules tested in isolation - Integration Testing: Modules combined & tested together \u2192 Top-Down, Bottom-Up, Sandwich approaches - Validation Testing: Validates against SRS requirements - System Testing: Entire",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 8
+    }
+  },
+  {
+    "id": "0d45a0d0-b2ec-4235-9210-cd71bd12552c",
+    "text": "ted in isolation - Integration Testing: Modules combined & tested together \u2192 Top-Down, Bottom-Up, Sandwich approaches - Validation Testing: Validates against SRS requirements - System Testing: Entire system tested end-to-end 6. Regression Testing \u2b50 - Re-testing after modifications/enhancements - Importance during maintenance 7. Software Testing Strategies - V-Model of Testing - Test Plan, Test Case, Test Suite 8. Debugging \u2b50 - Definition: Finding and fixing defects - Common Debugging Techniques: \u2192 Brute Force, Backtracking, Cause Elimination, Program Slicing, Rubber Duck Debugging ================================================================ UNIT - IV: COST ESTIMATION, PROJECT MANAGEMENT & SCM ================================================================ IMPORTANT TOPICS: 1. Software Cost Estimation \u2b50 - Zipf's Law - Overview of Estimation Techniques 2. COCOMO Model \u2b50\u2b50 (Compulsory in Minor-1 - Numerical) - Constructive Cost Model by Barry Boehm - Three Modes: \u2192 Organic: Small, sim",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 9
+    }
+  },
+  {
+    "id": "a8f15c9a-f6f7-40c1-b105-534f32570897",
+    "text": "Cost Estimation \u2b50 - Zipf's Law - Overview of Estimation Techniques 2. COCOMO Model \u2b50\u2b50 (Compulsory in Minor-1 - Numerical) - Constructive Cost Model by Barry Boehm - Three Modes: \u2192 Organic: Small, simple projects; E = 2.4(KLOC)^1.05 \u2192 Semi-detached: Medium complexity; E = 3.0(KLOC)^1.12 \u2192 Embedded: Complex, real-time; E = 2.2(KLOC)^1.20 \u2b50 - Basic COCOMO Formula: E = a(KLOC)^b - Development Time: T = c(E)^d - Numerical Example: \u2192 20,000 LOC (20 KLOC), Embedded mode \u2192 E = 2.2 \u00d7 (20)^1.5 = 2.2 \u00d7 89.44 \u2248 196.77 person-months - Intermediate & Detailed COCOMO (overview) 3. Function Point Models \u2b50 - FP-based cost estimation - Relation to project size & effort 4. Delphi Method - Expert-based estimation technique - Consensus through iterative rounds 5. Project Scheduling \u2b50 - Scheduling Concepts - Gantt Charts - PERT / CPM (Critical Path Method) - Earned Value Analysis (EVA): \u2192 EV (Earned Value), PV (Planned Value), AC (Actual Cost) \u2192 CPI = EV/AC, SPI = EV/PV 6. Risk Management \u2b50 - Risk Identifi",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 10
+    }
+  },
+  {
+    "id": "26b3f900-da73-4ffb-a2f9-828c364ae8d8",
+    "text": "antt Charts - PERT / CPM (Critical Path Method) - Earned Value Analysis (EVA): \u2192 EV (Earned Value), PV (Planned Value), AC (Actual Cost) \u2192 CPI = EV/AC, SPI = EV/PV 6. Risk Management \u2b50 - Risk Identification, Analysis, Planning, Monitoring - Types: Project, Product, Business risks 7. Error Tracking - Bug lifecycle & tracking tools 8. Software Configuration Management (SCM) \u2b50 (Frequently Asked) - Definition & Role in project development - Key Activities: \u2192 Configuration Identification \u2192 Version Control \u2192 Change Control \u2192 Configuration Auditing \u2192 Status Reporting - SCM Tools: Git, SVN, etc. 9. Software Maintenance \u2b50 - Types: Corrective, Adaptive, Perfective, Preventive - Program Evolution Dynamics (Lehman's Laws) 10. Project Planning & CASE Tools - Project Planning Activities - CASE (Computer Aided Software Engineering) Tools: \u2192 Upper CASE, Lower CASE, Integrated CASE ================================================================ TOPIC PRIORITY SUMMARY (Based on Exam Pattern Analysis) =",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 11
+    }
+  },
+  {
+    "id": "d2fac734-fef3-4b4a-bcde-fbc374318b94",
+    "text": "Aided Software Engineering) Tools: \u2192 Upper CASE, Lower CASE, Integrated CASE ================================================================ TOPIC PRIORITY SUMMARY (Based on Exam Pattern Analysis) ================================================================ \u2b50\u2b50\u2b50 HIGH PRIORITY (Asked in Minor-1, Minor-2 & Major): - SDLC & Waterfall Model (with diagram) - Functional vs Non-Functional Requirements - Requirement Engineering Process - Feasibility Studies (all types) - Cyclomatic Complexity (all 3 methods + CFG diagram) - Coupling & Cohesion (Low coupling - High cohesion) - Black Box Testing & BVA (Numerical test cases) - COCOMO Model (Numerical - Embedded mode) - Function Point Analysis - Software Configuration Management (SCM) \u2b50\u2b50 MEDIUM PRIORITY: - Prototyping Steps & Types - Halstead's Software Science - Architectural vs Low-Level Design - Modularization & Functional Independence - Top-Down vs Bottom-Up Design - Unit, Integration, System Testing levels - Regression Testing - Debuggin",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 12
+    }
+  },
+  {
+    "id": "b749724d-8ae5-4fd7-9384-049dfc2f31b4",
+    "text": "oftware Science - Architectural vs Low-Level Design - Modularization & Functional Independence - Top-Down vs Bottom-Up Design - Unit, Integration, System Testing levels - Regression Testing - Debugging Techniques - Decision Tables (with example) - Black Box vs White Box Testing \u2b50 STANDARD COVERAGE: - Spiral, Incremental, Evolutionary Models - SRS Document & Components - Structured Analysis & Data Dictionary - Design Structure Charts, Pseudo Codes - Zipf's Law - Delphi Method - Earned Value Analysis - CASE Tools - Lehman's Program Evolution Laws ================================================================ EXAM PATTERN NOTES ================================================================ Minor Test-1 (10 Marks, 1 Hr) [Covers Unit I]: - 2 Questions, attempt any 2 parts each (Q.a compulsory) - Q1a (Compulsory - 3 marks): SDLC + Waterfall Model with diagram - Q1b (2 marks): Prototyping steps + Functional & Non-functional Requirements - Q1c (2 marks): Requirements Elicitation & Analysis",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 13
+    }
+  },
+  {
+    "id": "66df3a69-141c-4910-bc37-24f6ea71311b",
+    "text": "ry) - Q1a (Compulsory - 3 marks): SDLC + Waterfall Model with diagram - Q1b (2 marks): Prototyping steps + Functional & Non-functional Requirements - Q1c (2 marks): Requirements Elicitation & Analysis - Q2a (Compulsory - 3 marks): COCOMO Numerical \u2192 E = 2.2 \u00d7 (KLOC)^1.5 for Embedded systems - Q2b (2 marks): Software Metrics & Measurements - Q2c (2 marks): Feasibility Studies - Tip: Always draw diagrams for SDLC/Waterfall; show full calculation steps in COCOMO numericals Minor Test-2 (20 Marks, 1 Hr) [Covers Unit II & III]: - 2 Questions, attempt any 2 parts each (Q.a compulsory) - Q1a (Compulsory - 5 marks): Cyclomatic Complexity \u2192 Define + all 3 calculation methods + CFG diagram - Q1b (5 marks): Decision Tables with scenario/example - Q1c (5 marks): Modularity, Coupling & Cohesion - Q2a (Compulsory - 5 marks): Test case design using BVC, Robust & Worst-case testing (Numerical) - Q2b (5 marks): Black Box vs White Box Testing - Q2c (5 marks): Short notes - FP Analysis / COCOMO / Defect-",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 14
+    }
+  },
+  {
+    "id": "8e2f2bfa-0bfc-4300-bf30-e974d66bb4f2",
+    "text": "Compulsory - 5 marks): Test case design using BVC, Robust & Worst-case testing (Numerical) - Q2b (5 marks): Black Box vs White Box Testing - Q2c (5 marks): Short notes - FP Analysis / COCOMO / Defect-Fault-Failure - Tip: Minor-2 is 20 marks (not 10) \u2014 prepare more thoroughly Major Exam (50 Marks, 3 Hrs): - Q1: Any 5 of 7 short parts (2 marks each) = All Units - Q2: Any 2 of 3 parts (5 marks each) = Design (Unit II) - Q3: Any 2 of 3 parts (5 marks each) = Metrics (Unit II) - Q4: Any 2 of 3 parts (5 marks each) = Testing (Unit III) - Q5: Any 2 of 3 parts (5 marks each) = Cost/SCM (Unit IV) - Tip: Always include diagrams (CFG, Waterfall, V-model); show steps in numericals (COCOMO, FP, Cyclomatic) ================================================================ QUICK REVISION COMPARISONS ================================================================ Waterfall vs Spiral vs Incremental: - Waterfall: Sequential, no feedback loops, low flexibility - Incremental: Partial deliveries, moderate",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 15
+    }
+  },
+  {
+    "id": "d36226c0-7b15-4a82-8242-c1e0b3c961b6",
+    "text": "=========================================================== Waterfall vs Spiral vs Incremental: - Waterfall: Sequential, no feedback loops, low flexibility - Incremental: Partial deliveries, moderate flexibility - Spiral: Risk-driven, iterative, high flexibility, costly Black Box vs White Box Testing: - Black Box: Functional, no code knowledge, end-user perspective - White Box: Structural, code knowledge required, developer perspective - Both used simultaneously for complete coverage Coupling vs Cohesion: - Cohesion: Internal module strength \u2192 HIGH is GOOD - Coupling: Inter-module dependency \u2192 LOW is GOOD - Goal: Functionally independent modules Defect vs Fault vs Failure: - Defect: Mistake in code or design - Fault: System in incorrect state due to defect - Failure: Observable incorrect system behavior Top-Down vs Bottom-Up Design: - Top-Down: Main module first, stubs for lower modules - Bottom-Up: Lower modules first, drivers for testing - Top-Down: Better for early interface testing",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 16
+    }
+  },
+  {
+    "id": "ff1de434-1aec-46be-8543-33ccf517b1d0",
+    "text": "ystem behavior Top-Down vs Bottom-Up Design: - Top-Down: Main module first, stubs for lower modules - Bottom-Up: Lower modules first, drivers for testing - Top-Down: Better for early interface testing - Bottom-Up: Better for reusing existing components COCOMO Modes: - Organic: a=2.4, b=1.05 (small, simple) - Semi-detached: a=3.0, b=1.12 (medium complexity) - Embedded: a=2.2, b=1.20 (complex, real-time systems) ================================================================ END OF DOCUMENT ================================================================",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_Software_Engineering_Important_Topics.txt",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_Software_Engineering_Important_Topics.txt",
+      "content_type": "important_topics",
+      "priority": 4,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 17
+    }
+  },
+  {
+    "id": "40a29340-89ea-4505-8a6e-2abb77e04e05",
+    "text": "B. Tech. Year: 3rd Semester: 6th BCS-352 - Software Engineering Number of Credits: 4 UNIT - I Software Process - Introduction, S/W Engineering Paradigm, Life Cycle Models (Waterfall, Incremental, Spiral, Evolutionary, Prototyping), Software Requirements - Functional and Non-Functional, Software Document, Requirement Engineering Process, Feasibility Studies, Software Prototyping, Prototyping in Software Process, Data - Functional and Behavioral Models, Structured Analysis and Data Dictionary. B. Tech. Year: 3rd Semester: 6th BCS-352 - Software Engineering Number of Credits: 4 UNIT - II Basic Concept of Software Design, Architectural Design, Low Level Design: Modularization, Design Structure Charts, Pseudo Codes, Flow Charts, Coupling and Cohesion Measures, Design Strategies: Function Oriented Design, Object Oriented Design, Top-Down and Bottom-Up Design. Software Measurement and Metrics: Various Size Oriented Measures: Halstead's Software Science, Function Point (FP) Based Measures, Cyc",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_software_engineering_Syllabus.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_software_engineering_Syllabus.pdf",
+      "content_type": "syllabus",
+      "priority": 3,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "43328711-1857-4ba2-bf38-804a11f748a5",
+    "text": "ed Design, Object Oriented Design, Top-Down and Bottom-Up Design. Software Measurement and Metrics: Various Size Oriented Measures: Halstead's Software Science, Function Point (FP) Based Measures, Cyclomatic Complexity Measures: Control Flow Graph. B. Tech. Year: 3rd Semester: 6th BCS-352 - Software Engineering Number of Credits: 4 UNIT - III Software Testing - Taxonomy of S/W Testing Levels, Black Box Testing, Testing Boundary Conditions, Structural Testing, Regression Testing, S/W Testing Strategies, Unit Testing, Integration Testing, Validation Testing, System Testing and Debugging. B. Tech. Year: 3rd Semester: 6th BCS-352 - Software Engineering Number of Credits: 4 UNIT - IV Measures and Measurements - Zipf's Law, Software Cost Estimation, Function Point Models, COCOMO Model, Delphi Method, Scheduling, Earned Value Analysis, Error Tracking, Software Configuration Management, Program Evolution Dynamics, Software Maintenance, Project Planning, Project Scheduling, Risk Management, Cas",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_software_engineering_Syllabus.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_software_engineering_Syllabus.pdf",
+      "content_type": "syllabus",
+      "priority": 3,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "44ddfeda-e5b2-407c-80f1-2590eb02af95",
+    "text": "thod, Scheduling, Earned Value Analysis, Error Tracking, Software Configuration Management, Program Evolution Dynamics, Software Maintenance, Project Planning, Project Scheduling, Risk Management, Case Tools.",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-352_software_engineering_Syllabus.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-352_software_engineering_Syllabus.pdf",
+      "content_type": "syllabus",
+      "priority": 3,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "9b8bf0e2-2033-4bd0-9d69-cfdf8abf0124",
+    "text": "BCS-35 B.Tech (SEM VI) Even Semester Minor Test (Examination) 2024-2025 Software Engineering Time: 1 Hour Max. Marks: 10 Note: Answer all questions Q.1 Attempt any two parts of the following. Q.1 (a) is compulsory. (a) What is the Software Development Life Cycle (SDLC)? Draw a diagram for a pure waterfall life cycle and also explain each phase. [Marks: 3] (b) Explain the steps involved in prototyping. What are functional and non-functional Requirements? [Marks: 2] (c) Interpret about requirements elicitation and analysis in the requirements engineering process. [Marks: 2] BCS-35 | Software Engineering | Minor Test 2024-2025 Q.2 Attempt any two parts of the following. Q.2 (a) is compulsory. (a) A company needs to develop a digital signal processing software for one of its newest inventions. The software is expected to have 20,000 lines of code. The company needs to determine the effort in person-months needed to develop this software using the basic COCOMO model. The multiplicative fact",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-35_Software_Engineering_Minor1.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-35_Software_Engineering_Minor1.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "f782f8e0-bb3a-46de-9844-01b3bc2e22b7",
+    "text": "The software is expected to have 20,000 lines of code. The company needs to determine the effort in person-months needed to develop this software using the basic COCOMO model. The multiplicative factor for this model is given as 2.2 for the software development on embedded systems, while the exponentiation factor is given as 1.5. What is the estimated effort in person-months? [Marks: 3] (b) What are software metrics and measurements? [Marks: 2] (c) Interpret about the feasibility studies of the requirements engineering process. [Marks: 2]",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "BCS-35_Software_Engineering_Minor1.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\BCS-35_Software_Engineering_Minor1.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "c61d7c17-8f8f-480a-91b6-0d8dc83b994e",
+    "text": "Year: 3rd Semester: 6th Major Examination: 2024-25 Software Engineering Time: 3 Hrs. Max Marks: 50 Note: Attempt ALL questions. All questions carry equal marks. Q1. Attempt any FIVE parts of the following (Each part carries 2 Marks) (a). Explain the different software life cycle models. Compare the Waterfall, Incremental, and Spiral models in terms of risk handling and user involvement. (b). Define software engineering. Describe the significance of a software process in software development. (c). Discuss the various types of software paradigms. Highlight their key features and differences. (d). What are functional and non-functional requirements? Provide suitable examples for each. (e). Explain the Requirement Engineering Process. Illustrate each step with a brief description. (f). What is a Software Requirements Specification (SRS) document? What are its components? (g). Describe the role of feasibility studies in software development. Discuss different types of feasibility. Year: 3rd",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "SoftwareEngineering_PYQ_major.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\SoftwareEngineering_PYQ_major.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 1
+    }
+  },
+  {
+    "id": "3ff67f6d-a007-47fb-87dd-5729b241a93c",
+    "text": "a Software Requirements Specification (SRS) document? What are its components? (g). Describe the role of feasibility studies in software development. Discuss different types of feasibility. Year: 3rd Semester: 6th Major Examination: 2024-25 Software Engineering Time: 3 Hrs. Max Marks: 50 Note: Attempt ALL questions. All questions carry equal marks. Q2. Attempt any TWO parts of the following (Each part carries 5 Marks) (a). Describe the process of software design. Differentiate between architectural design and detailed (low-level) design. (b). What is modularization? How does it help in managing software complexity? (c). Differentiate between Top-Down and Bottom-Up design approaches with examples. Q3. Attempt any TWO parts of the following (Each part carries 5 Marks) (a). What are software metrics? Explain Halstead's Software Science and its significance in measuring code complexity. (b). Define Function Point (FP) Analysis. Explain how it helps in estimating the size of software. (c).",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "SoftwareEngineering_PYQ_major.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\SoftwareEngineering_PYQ_major.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 2
+    }
+  },
+  {
+    "id": "0e82d684-1021-4833-824e-05b399f54f97",
+    "text": "metrics? Explain Halstead's Software Science and its significance in measuring code complexity. (b). Define Function Point (FP) Analysis. Explain how it helps in estimating the size of software. (c). Describe Cyclomatic Complexity. How is it calculated using a Control Flow Graph? Provide an example. Year: 3rd Semester: 6th Major Examination: 2024-25 Software Engineering Time: 3 Hrs. Max Marks: 50 Note: Attempt ALL questions. All questions carry equal marks. Q4. Attempt any TWO parts of the following (Each part carries 5 Marks) (a). Explain the different levels of software testing with suitable examples. (b). Differentiate between Structural Testing and Functional Testing. (c). Discuss Regression Testing. Why is it important during maintenance and enhancements? Q5. Attempt any TWO parts of the following (Each part carries 5 Marks) (a). What is Debugging? Discuss the common techniques used to debug software. (b). Describe the COCOMO model in detail. How is it used for software cost esti",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "SoftwareEngineering_PYQ_major.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\SoftwareEngineering_PYQ_major.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 3
+    }
+  },
+  {
+    "id": "f1f51eda-c02b-45a1-af82-0136699a335c",
+    "text": "the following (Each part carries 5 Marks) (a). What is Debugging? Discuss the common techniques used to debug software. (b). Describe the COCOMO model in detail. How is it used for software cost estimation? (c). What is Software Configuration Management (SCM)? Explain its role in project development.",
+    "metadata": {
+      "branch": "cse",
+      "semester": 6,
+      "filename": "SoftwareEngineering_PYQ_major.pdf",
+      "source_path": "C:\\Users\\ASUS\\Desktop\\EduMind_Codex\\knowledge_base\\cse\\semester_6\\software_engineering_BCS_35\\SoftwareEngineering_PYQ_major.pdf",
+      "content_type": "pyq",
+      "priority": 2,
+      "subject": "Software Engineering",
+      "subject_code": "BCS-35",
+      "subject_slug": "software-engineering",
+      "chunk_number": 4
+    }
+  }
+]

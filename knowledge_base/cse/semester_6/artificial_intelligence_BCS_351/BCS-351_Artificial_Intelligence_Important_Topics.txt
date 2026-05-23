@@ -1,0 +1,476 @@
+================================================================
+SUBJECT: ARTIFICIAL INTELLIGENCE
+SUBJECT CODE: BCS-351
+BRANCH: B.Tech. (CSE) | Year: III | Semester: VI
+Credits: 5
+================================================================
+
+================================================================
+UNIT - I: SEARCH ALGORITHMS & INTELLIGENT AGENTS
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Artificial Intelligence - Introduction
+   - Definition & Scope of AI
+   - History & Applications of AI
+   - Informed vs Uninformed Search (difference + examples)
+
+2. Intelligent Agents ⭐ (Asked in Minor-1 & Major)
+   - Definition of an Agent & Intelligent Agent
+   - Types of Intelligent Agents:
+     → Simple Reflex Agent
+     → Model-Based Reflex Agent
+     → Goal-Based Agent
+     → Utility-Based Agent
+     → Learning Agent
+   - Agent Environment types: Fully/Partially Observable,
+     Deterministic/Stochastic, Static/Dynamic, Discrete/Continuous
+
+3. Uninformed Search Algorithms
+   - BFS (Breadth-First Search)
+   - DFS (Depth-First Search)
+   - Uniform Cost Search (UCS) ⭐ (Numerical in Minor-1)
+     → Expands node with lowest path cost g(n)
+     → Always finds optimal solution
+     → Example: S→A(1)→D(2)→C(3)→G(5) is cheaper than S→G(12)
+
+4. Informed Search Algorithms ⭐⭐ (Compulsory in Minor-1)
+   - Best First Search (Greedy)
+     → Expands node with lowest h(n) only
+     → Not always optimal
+   - A* Search Algorithm ⭐⭐ (Numerical - MUST PRACTISE)
+     → f(n) = g(n) + h(n)
+       (g = cost so far, h = heuristic estimate to goal)
+     → Optimal & Complete if h(n) is admissible
+     → Step-by-step: Maintain OPEN & CLOSED lists
+     → Example Numerical:
+        Graph: s→a(3), s→b(2), a→b(3), a→c(1), b→d(3),
+               b→e(5), c→d(2)
+        Heuristics: h(s)=1, h(a)=3, h(b)=3, h(c)=0, h(d)=0
+        Path: s→a→c→d, f = 3+1+2 + 0 = 6 (optimal)
+   - A* vs Best First Search Comparison:
+     → Optimality: A* (Yes), BFS-Greedy (No)
+     → Completeness: A* (Yes), BFS-Greedy (No)
+     → Time/Space: A* uses more memory
+
+5. Beyond Classical Search
+   - Hill Climbing (Local Search)
+   - Simulated Annealing
+   - Beam Search
+
+6. Adversarial Search ⭐ (Asked in Major)
+   - Definition: Search in multi-agent competitive environments
+   - Mini-Max Algorithm:
+     → MAX player maximizes score, MIN player minimizes
+     → Recursively evaluates game tree
+     → Optimal strategy for 2-player zero-sum games
+   - Alpha-Beta Pruning:
+     → Prunes branches that cannot affect final decision
+     → Reduces nodes evaluated without changing result
+   - Classical Search vs Adversarial Search comparison
+
+7. Constraint Satisfaction Problems (CSP) ⭐ (Frequently Asked)
+   - Definition: Variables, Domains, Constraints
+   - Real-life examples: Map coloring, N-Queens, Sudoku
+   - Backtracking Algorithm for CSP:
+     → Assign value → Check constraints → Backtrack if fail
+   - Forward Checking & Arc Consistency
+
+================================================================
+UNIT - II: KNOWLEDGE REPRESENTATION & REASONING
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Knowledge Representation ⭐ (Asked in Minor-1 & Major)
+   - Definition & Need for Knowledge Representation
+   - Methods/Techniques:
+     → Logical Representation (Propositional & FOL)
+     → Semantic Networks
+     → Frames
+     → Production Rules
+     → Ontologies
+   - Comparison of techniques
+   - Knowledge Representation under Uncertainty
+
+2. Logical Agents
+   - Propositional Logic
+   - Inference Rules: Modus Ponens, Resolution
+
+3. First-Order Logic (FOL) ⭐⭐ (Compulsory in Minor-1 & Major)
+   - Syntax: Constants, Variables, Predicates, Functions,
+     Quantifiers (∀ - Universal, ∃ - Existential)
+   - Converting English to FOL ⭐ (Numerical - MUST PRACTISE)
+     → "Every student passed" → ∀x Student(x) → Passed(x)
+     → "There exists a number > 10" → ∃x Number(x) ∧ Greater(x,10)
+     → "No dogs can fly" → ∀x Dog(x) → ¬Fly(x)
+     → "No one at two places" → ∀x ∀t ¬(At(x,p1,t) ∧ At(x,p2,t))
+     → "Honest & hardworking → succeed" →
+        ∀x Honest(x) ∧ Hardworking(x) → Succeed(x)
+   - Unification & Resolution in FOL
+
+4. Inference in First-Order Logic ⭐
+   - Forward Chaining:
+     → Data-driven, bottom-up reasoning
+     → Start from known facts → derive new facts
+   - Backward Chaining:
+     → Goal-driven, top-down reasoning
+     → Start from goal → find supporting facts
+   - Forward vs Backward Chaining Comparison (with example)
+
+5. Classical Planning
+   - STRIPS Representation
+   - Planning as State-Space Search
+   - Planning Graphs (Graphplan)
+   - Boolean Satisfiability approach
+
+6. Uncertain Knowledge & Reasoning
+   - Need for probabilistic reasoning
+   - Approaches to handle uncertainty:
+     → Probability Theory
+     → Bayesian Reasoning
+     → Fuzzy Logic
+     → Dempster-Shafer Theory
+
+7. Probabilistic Reasoning ⭐
+   - Basic Probability: P(A), P(A|B), Bayes' Theorem
+     → P(A|B) = P(B|A) × P(A) / P(B)
+   - Joint Probability Distribution
+
+8. Bayesian Belief Network (BBN) ⭐⭐ (Compulsory in Minor-2 & Major)
+   - Definition: Directed Acyclic Graph (DAG) of random variables
+   - Components:
+     → Nodes (random variables)
+     → Directed edges (causal relationships)
+     → Conditional Probability Tables (CPT)
+   - Joint Probability Expression:
+     → P(B,E,A,J,M) = P(B)·P(E)·P(A|B,E)·P(J|A)·P(M|A)
+   - Numericals using CPTs ⭐ (MUST PRACTISE)
+     → Classic: Burglary-Earthquake-Alarm-JohnCalls-MaryCalls
+     → P(A=T, B=F, E=F) = P(A|B=F,E=F) × P(B=F) × P(E=F)
+                        = 0.001 × 0.999 × 0.998 ≈ 0.000999
+
+9. Making Decisions
+   - Simple & Complex Decision Making
+   - Utility Theory: Expected Utility = Σ P(outcome) × U(outcome)
+
+================================================================
+UNIT - III: PLANNING, GENETIC ALGORITHMS & LEARNING MODELS
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Planning in Non-Deterministic Domains
+   - Temporal & Resource Constraints
+   - Acting under Uncertainty
+
+2. Genetic Algorithm (GA) ⭐⭐ (Numerical in Major)
+   - Inspiration: Darwinian Evolution
+   - Key Components:
+     → Chromosome (binary string representation)
+     → Population
+     → Fitness Function
+     → Selection (Roulette Wheel, Tournament)
+     → Crossover (Single-point, Two-point)
+     → Mutation
+   - Steps of GA:
+     1. Initialize Population
+     2. Evaluate Fitness
+     3. Selection
+     4. Crossover
+     5. Mutation
+     6. Repeat until termination
+   - Numerical Example: Maximize f(x) = -x² + 10x, range [0,7]
+     → 3-bit binary: 000=0, 001=1, ..., 111=7
+     → Population: 010(2), 101(5), 111(7), 001(1)
+     → Fitness: f(2)=16, f(5)=25, f(7)=21, f(1)=9
+     → Roulette probabilities: 16/71, 25/71, 21/71, 9/71
+   - Applications of GA
+
+3. Reinforcement Learning (RL) ⭐ (Asked in Minor-2 & Major)
+   - Definition: Agent learns by reward/punishment
+   - Components: Agent, Environment, State, Action, Reward
+   - Categories of RL:
+     → Model-Based, Model-Free, Value-Based
+   - Q-Learning ⭐:
+     → Off-policy, model-free algorithm
+     → Q(s,a) ← Q(s,a) + α[r + γ·max Q(s',a') - Q(s,a)]
+     → Builds Q-table of state-action values
+   - SARSA:
+     → On-policy algorithm
+     → Q(s,a) ← Q(s,a) + α[r + γ·Q(s',a') - Q(s,a)]
+   - Q-Learning vs SARSA Comparison:
+     → Q-Learning: Off-policy, learns optimal Q regardless of policy
+     → SARSA: On-policy, learns Q for current policy
+
+4. Hidden Markov Models (HMM) ⭐⭐ (Asked in Minor-2 & Major)
+   - Definition & Structure:
+     → Hidden States (not directly observable)
+     → Observations (visible outputs)
+     → Initial Probabilities (π)
+     → Transition Probabilities (A matrix)
+     → Emission Probabilities (B matrix)
+   - Three Problems of HMM:
+     → Evaluation: Forward Algorithm
+     → Decoding: Viterbi Algorithm ⭐ (Numerical)
+     → Learning: Baum-Welch Algorithm
+   - Viterbi Algorithm Numerical ⭐ (MUST PRACTISE):
+     → States: Rainy, Sunny | Obs: Walk, Shop, Clean
+     → Calculate most probable hidden state sequence
+     → δ(t,s) = max[δ(t-1,s') × A(s'→s)] × B(s,obs_t)
+   - Number of hidden sequences of length T with n states = n^T
+
+5. Probabilistic Models & Learning
+   - Naive Bayes Model ⭐⭐ (Numerical in Minor-2 & Major)
+     → Assumes feature independence given class
+     → P(class|features) ∝ P(class) × ΠP(feature_i|class)
+     → Numerical: Fruit classification (Long, Sweet, Yellow)
+       P(Banana|L,S,Y) ∝ P(Banana) × P(L|B) × P(S|B) × P(Y|B)
+                       = 500/1000 × 400/500 × 350/500 × 450/500
+   - EM (Expectation-Maximization) Algorithm ⭐
+     → Used for learning with hidden/incomplete data
+     → E-Step: Estimate expected values of hidden variables
+     → M-Step: Maximize likelihood given expected values
+     → Iterate until convergence
+
+================================================================
+UNIT - IV: MACHINE LEARNING, FUZZY LOGIC & NLP
+================================================================
+
+IMPORTANT TOPICS:
+
+1. Forms of Learning
+   - Supervised Learning: Labeled data, predict output
+   - Unsupervised Learning: Unlabeled data, find patterns
+   - Reinforcement Learning: Learn from rewards
+   - Semi-supervised Learning
+
+2. Decision Trees ⭐⭐ (Numerical in Minor-2 & Major)
+   - ID3 Algorithm:
+     → Select attribute with highest Information Gain as root
+     → Entropy: H(S) = -Σ p_i × log2(p_i)
+     → Information Gain: IG(S,A) = H(S) - Σ(|Sv|/|S|)×H(Sv)
+   - Numerical Steps:
+     1. Compute entropy of full dataset
+     2. Compute IG for each attribute
+     3. Split on attribute with max IG
+     4. Repeat recursively
+   - Overfitting vs Underfitting ⭐:
+     → Overfitting: Model too complex, fits training noise
+     → Underfitting: Model too simple, misses patterns
+     → Solutions: Pruning, Cross-validation, Regularization
+
+3. Classification vs Regression
+   - Classification: Discrete output (Yes/No, Cat/Dog)
+   - Regression: Continuous output (price, temperature)
+
+4. k-Nearest Neighbors (k-NN) ⭐ (Numerical in Major)
+   - Classify based on k nearest training examples
+   - Euclidean Distance: d = √Σ(xi - yi)²
+   - Choose k (odd number to avoid ties)
+   - Curse of Dimensionality: Distance becomes meaningless
+     in very high dimensions
+
+5. Evaluating Hypotheses
+   - Bias-Variance Tradeoff
+   - Cross-Validation
+   - Precision, Recall, F1-Score, Accuracy
+
+6. Fuzzy Logic ⭐ (Asked in Minor-2 & Major)
+   - Definition: Deals with degrees of truth (0 to 1)
+   - Crisp Logic vs Fuzzy Logic:
+     → Crisp: Binary (True/False, 0 or 1)
+     → Fuzzy: Partial membership (0.0 to 1.0)
+   - Membership Function: Defines degree of membership
+     → Types: Triangular, Trapezoidal, Gaussian
+   - Fuzzy Set Operations:
+     → Union: μ(A∪B) = max(μA, μB)
+     → Intersection: μ(A∩B) = min(μA, μB)
+     → Complement: μ(Ā) = 1 - μA
+     → Difference: μ(A-B) = min(μA, 1-μB)
+   - Applications: Control systems, medical diagnosis,
+     image processing
+
+7. Statistical Learning
+   - Naive Bayes Models (see Unit III)
+   - Learning with Complete & Hidden Data
+   - EM Algorithm (see Unit III)
+
+8. Natural Language Processing (NLP) ⭐ (Asked in Major)
+   - NLP Pipeline / Life Cycle Steps:
+     1. Text Acquisition
+     2. Tokenization: Split text into words/tokens
+     3. Stop Word Removal
+     4. Stemming: Reduce word to root form (running→run)
+     5. Lemmatization: Dictionary-based root (better→good)
+     6. POS Tagging: Assign part-of-speech labels
+     7. Named Entity Recognition (NER): Identify entities
+        (person, place, organization)
+     8. Parsing & Semantic Analysis
+     9. Pragmatic Analysis
+   - Stemming vs Lemmatization ⭐:
+     → Stemming: Fast, crude, may not give real words
+     → Lemmatization: Slower, accurate, gives real words
+   - Applications: Chatbots, Translation, Sentiment Analysis
+
+9. Robotics & Perception (Overview)
+   - Perception in AI
+   - Sensors & Actuators
+   - Robot navigation & path planning
+
+================================================================
+TOPIC PRIORITY SUMMARY (Based on Exam Pattern Analysis)
+================================================================
+
+⭐⭐⭐ HIGH PRIORITY (Asked in Minor-1, Minor-2 & Major):
+  - A* Search Algorithm (Numerical - step by step)
+  - Uniform Cost Search (Numerical)
+  - FOL Conversion from English sentences (Numerical)
+  - Bayesian Belief Network - BBN (Numerical with CPT)
+  - Naive Bayes Classification (Numerical)
+  - Decision Tree - ID3 Algorithm (Numerical - entropy + IG)
+  - Cyclomatic Complexity / Viterbi Algorithm (Numerical)
+  - Hidden Markov Models (HMM) - Viterbi (Numerical)
+  - Genetic Algorithm (Numerical - fitness, selection, crossover)
+  - Fuzzy Logic (definition, crisp vs fuzzy, operations)
+
+⭐⭐ MEDIUM PRIORITY:
+  - Intelligent Agents (types & environments)
+  - A* vs Best First Search comparison
+  - Constraint Satisfaction Problems + Backtracking
+  - Knowledge Representation techniques
+  - Forward vs Backward Chaining
+  - Mini-Max Algorithm + Alpha-Beta Pruning
+  - Q-Learning vs SARSA comparison
+  - EM Algorithm
+  - NLP Pipeline (tokenization, POS, NER)
+  - Overfitting vs Underfitting
+  - k-NN Algorithm (Euclidean distance numerical)
+
+⭐ STANDARD COVERAGE:
+  - Informed vs Uninformed Search (overview)
+  - Classical Planning (STRIPS, Planning Graphs)
+  - Hill Climbing & Simulated Annealing
+  - Utility Theory & Decision Making
+  - Statistical Learning
+  - Robotics & Perception
+  - Lemmatization vs Stemming
+
+================================================================
+EXAM PATTERN NOTES
+================================================================
+
+Minor Test-1 (10 Marks, 1 Hr) [Covers Unit I & II]:
+  - 2 Questions, attempt any 2 parts each (Q.a compulsory)
+  - Q1a (Compulsory - 5 marks):
+      (i) A* Algorithm Numerical [3 marks]
+      (ii) A* vs Best First Search comparison [2 marks]
+  - Q1b (3 marks): Intelligent Agents - types & definition
+  - Q1c (3 marks): Uniform Cost Search Numerical
+  - Q2a (Compulsory - 4 marks): FOL conversion (4 sentences)
+  - Q2b (3 marks): Knowledge Representation - methods
+  - Q2c (3 marks): Forward vs Backward Chaining with example
+  - Tip: Always show OPEN/CLOSED list expansion in A* numerical;
+    show all steps with f(n)=g(n)+h(n) for each node
+
+Minor Test-2 (20 Marks, 1 Hr) [Covers Unit II, III & IV]:
+  - Q1a (Compulsory - 5 marks): BBN Numerical (CPT-based)
+      → Joint probability expression + probability calculations
+  - Q1b (4 marks): Naive Bayes Classification Numerical
+  - Q1c (3 marks): Fuzzy Logic - definition + 4 operations
+  - Q1d (3 marks): Classical Planning Algorithms
+  - Q2 - Any 2 of 3 (5 marks each):
+      → Decision Tree (ID3) Numerical
+      → HMM - Forward Algorithm & sequence prediction
+      → Reinforcement Learning - Q-Learning vs SARSA
+  - Q3 - Any 2 of 3 (5 marks each):
+      → A* Search with detailed example
+      → CSP + Backtracking with example
+      → NLP Pipeline explanation
+  - Tip: Minor-2 is 20 marks — numericals are central;
+    practise BBN, Naive Bayes & HMM Viterbi thoroughly
+
+Major Exam (50 Marks, 3 Hrs):
+  - Q1: Any 5 of 7 short parts (2 marks each) = All Units
+  - Q2: Any 2 of 3 parts (5 marks each) = Unit I (Search + Agents)
+  - Q3: Any 2 of 3 parts (5 marks each) = Unit II (KR + FOL + BBN)
+  - Q4: Any 2 of 3 parts (5 marks each) = Unit III (GA + RL + HMM)
+  - Q5: Any 2 of 3 parts (5 marks each) = Unit IV (ML + NLP)
+  - Tip: At least 2-3 numericals appear in every major exam;
+    always write formulas before substituting values
+
+================================================================
+QUICK REVISION: KEY FORMULAS
+================================================================
+
+A* Search:
+  f(n) = g(n) + h(n)
+  g(n) = cost from start to n
+  h(n) = heuristic estimate from n to goal
+
+Entropy (ID3):
+  H(S) = -Σ p_i × log2(p_i)
+
+Information Gain (ID3):
+  IG(S,A) = H(S) - Σ (|Sv|/|S|) × H(Sv)
+
+Naive Bayes:
+  P(C|x1,x2,...xn) ∝ P(C) × P(x1|C) × P(x2|C) × ... × P(xn|C)
+
+Bayes' Theorem:
+  P(A|B) = P(B|A) × P(A) / P(B)
+
+Q-Learning Update:
+  Q(s,a) ← Q(s,a) + α[r + γ·max Q(s',a') - Q(s,a)]
+
+SARSA Update:
+  Q(s,a) ← Q(s,a) + α[r + γ·Q(s',a') - Q(s,a)]
+
+Viterbi (HMM):
+  δ(t,s) = max[δ(t-1,s') × A(s'→s)] × B(s, obs_t)
+
+HMM Hidden Sequences:
+  Number = n^T  (n = states, T = sequence length)
+
+Euclidean Distance (k-NN):
+  d = √Σ(xi - yi)²
+
+Genetic Algorithm Fitness Selection (Roulette):
+  P(individual_i) = fitness_i / Σ(all fitness values)
+
+================================================================
+QUICK REVISION: KEY COMPARISONS
+================================================================
+
+A* vs Best First Search:
+  - A*: f(n)=g(n)+h(n), optimal, complete, more memory
+  - BFS-Greedy: f(n)=h(n) only, not optimal, not complete
+
+Informed vs Uninformed Search:
+  - Informed: Uses heuristic h(n) → A*, Best First
+  - Uninformed: No heuristic → BFS, DFS, UCS
+
+Forward vs Backward Chaining:
+  - Forward: Facts → Goal (data-driven)
+  - Backward: Goal → Facts (goal-driven)
+
+Q-Learning vs SARSA:
+  - Q-Learning: Off-policy, learns max Q regardless of action taken
+  - SARSA: On-policy, learns Q for action actually taken
+
+Fuzzy vs Crisp Logic:
+  - Crisp: True(1) or False(0) only
+  - Fuzzy: Any value between 0.0 and 1.0
+
+Stemming vs Lemmatization:
+  - Stemming: Fast, crude (studies→studi), may not be real word
+  - Lemmatization: Slow, accurate (better→good), real word
+
+Overfitting vs Underfitting:
+  - Overfitting: Low training error, high test error (too complex)
+  - Underfitting: High training error, high test error (too simple)
+
+================================================================
+END OF DOCUMENT
+================================================================
